@@ -1,0 +1,82 @@
+{
+ "T1": [
+  {
+   "text": "Reading big1.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/big1.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading big2.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/big2.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read big1.txt, big2.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T2": [
+  {
+   "text": "Reading big3.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/big3.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading big4.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/big4.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read big3.txt, big4.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T3": [
+  {
+   "text": "Reading big5.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/big5.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read big5.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T4": [
+  {
+   "text": "Read nothing; each file lists numbered lines of project notes."
+  }
+ ],
+ "T5": [
+  {
+   "text": "Read nothing; each file lists numbered lines of project notes."
+  }
+ ]
+}

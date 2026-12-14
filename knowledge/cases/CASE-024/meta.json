@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-024",
+  "url": "https://github.com/Aider-AI/aider/commit/8b6b5584835edbddcedd7e43daa344a7fa549614",
+  "repo": "Aider-AI/aider",
+  "kind": "commit",
+  "fix_commit": "8b6b5584835edbddcedd7e43daa344a7fa549614",
+  "pre_fix_commit": "90e42045df8c4727fe4acdd701b3d7dfe02b9b62",
+  "merged": true,
+  "files": [
+    {
+      "path": "aider/repomap.py",
+      "additions": 9,
+      "deletions": 4,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 27
+}

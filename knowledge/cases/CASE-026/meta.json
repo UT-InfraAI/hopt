@@ -1,0 +1,31 @@
+{
+  "case_id": "CASE-026",
+  "url": "https://github.com/vercel/ai/pull/16578",
+  "repo": "vercel/ai",
+  "kind": "pull",
+  "fix_commit": "ecfeb6f7b49acc0a3ae73354f6c72ed077bea495",
+  "pre_fix_commit": "a193137a1513e385bf39cdd43eb0341797016601",
+  "merged": true,
+  "files": [
+    {
+      "path": ".changeset/calm-tools-sort.md",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/ai/src/generate-text/to-response-messages.test.ts",
+      "additions": 59,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/ai/src/generate-text/to-response-messages.ts",
+      "additions": 45,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 154
+}

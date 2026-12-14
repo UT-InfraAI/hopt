@@ -1,0 +1,82 @@
+{
+  "case_id": "CASE-114",
+  "url": "https://github.com/QwenLM/qwen-code/pull/14255",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "93ebc9af5b0975a146a3745469848ce21c7f30f8",
+  "pre_fix_commit": "6699eb8324c121991f4d6385aeb603111e54518a",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/core/src/core/anthropicContentGenerator/converter.ts",
+      "additions": 8,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/client.test.ts",
+      "additions": 35,
+      "deletions": 22,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.ts",
+      "additions": 24,
+      "deletions": 13,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/environmentContext.test.ts",
+      "additions": 42,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/environmentContext.ts",
+      "additions": 10,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/dashscope.test.ts",
+      "additions": 6,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/dashscope.ts",
+      "additions": 11,
+      "deletions": 41,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/types.ts",
+      "additions": 0,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/prompts.test.ts",
+      "additions": 1,
+      "deletions": 16,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/prompts.ts",
+      "additions": 0,
+      "deletions": 7,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 593,
+  "title": "Move git snapshots out of the system prompt",
+  "mechanism": "Moves branch, status, and recent-commit context into the startup user prelude. Preserves snapshot refresh behavior on resume, compaction, clear, and directory changes while stabilizing the system prefix.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-001",
+    "RULE-004"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

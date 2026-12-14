@@ -1,0 +1,154 @@
+{
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "defect",
+              "opportunity"
+            ]
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "start_line": {
+                  "type": "integer"
+                },
+                "end_line": {
+                  "type": "integer"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "start_line",
+                "end_line",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "mechanism": {
+            "type": "string"
+          },
+          "proposal": {
+            "type": "string"
+          },
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "validation": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "expected_effect": {
+            "type": "string"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "rule",
+              "composed",
+              "new"
+            ]
+          },
+          "impact_type": {
+            "type": "string",
+            "enum": [
+              "efficiency",
+              "measurement"
+            ]
+          },
+          "unknowns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "falsification": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "title",
+          "rule_ids",
+          "kind",
+          "confidence",
+          "evidence",
+          "mechanism",
+          "proposal",
+          "preconditions",
+          "validation",
+          "expected_effect",
+          "basis",
+          "impact_type",
+          "unknowns",
+          "falsification"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "already_good": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_experiment": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "summary",
+    "findings",
+    "already_good",
+    "limitations",
+    "next_experiment"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,304 @@
+{
+  "case_id": "CASE-122",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/4865",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "bd1102319ae9cc88e2325bb17f99eebb24493ab8",
+  "pre_fix_commit": "cccc6f4e3e1d819b9417107a6d46a03bd561d0ea",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/agent.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/anthropic.md",
+      "additions": 36,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/bedrock.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/__init__.py",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+      "additions": 31,
+      "deletions": 16,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/agent/__init__.py",
+      "additions": 16,
+      "deletions": 11,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/direct.py",
+      "additions": 26,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/durable_exec/dbos/_mcp.py",
+      "additions": 6,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/durable_exec/temporal/_mcp.py",
+      "additions": 8,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+      "additions": 6,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+      "additions": 40,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/__init__.py",
+      "additions": 85,
+      "deletions": 21,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+      "additions": 44,
+      "deletions": 14,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+      "additions": 13,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/cohere.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/gemini.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/google.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/groq.py",
+      "additions": 4,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/huggingface.py",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/instrumented.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/mistral.py",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+      "additions": 18,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/outlines.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/xai.py",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/_dynamic.py",
+      "additions": 5,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/abstract.py",
+      "additions": 10,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/combined.py",
+      "additions": 7,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/fastmcp.py",
+      "additions": 8,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/function.py",
+      "additions": 5,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/toolsets/wrapper.py",
+      "additions": 5,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "tests/models/test_anthropic.py",
+      "additions": 182,
+      "deletions": 7,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_bedrock.py",
+      "additions": 63,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_fallback.py",
+      "additions": 44,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_google.py",
+      "additions": 10,
+      "deletions": 3,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_instrumented.py",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_mcp_sampling.py",
+      "additions": 8,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_model_request_parameters.py",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_openai.py",
+      "additions": 87,
+      "deletions": 9,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_openrouter.py",
+      "additions": 4,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_agent.py",
+      "additions": 23,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_dbos.py",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_direct.py",
+      "additions": 66,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_fastmcp.py",
+      "additions": 14,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_logfire.py",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_mcp.py",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_messages.py",
+      "additions": 44,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_toolsets.py",
+      "additions": 66,
+      "deletions": 15,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 2444,
+  "title": "Cache static instructions before dynamic instructions",
+  "mechanism": "Introduces structured instruction parts carrying static/dynamic provenance. Anthropic and Bedrock adapters use that distinction to place cache boundaries after static instructions rather than after changing instruction material.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-010",
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

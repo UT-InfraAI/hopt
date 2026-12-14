@@ -1,0 +1,382 @@
+{
+ "T1": [
+  {
+   "text": "Reading file1.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file1.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file2.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file2.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file3.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file3.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file1.txt, file2.txt, file3.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T2": [
+  {
+   "text": "Reading file4.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file4.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file5.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file5.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file6.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file6.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file4.txt, file5.txt, file6.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T3": [
+  {
+   "text": "Reading file7.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file7.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file8.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file8.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file9.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file9.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file7.txt, file8.txt, file9.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T4": [
+  {
+   "text": "Reading file10.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file10.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file1.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file1.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file2.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file2.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file10.txt, file1.txt, file2.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T5": [
+  {
+   "text": "Reading file3.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file3.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file4.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file4.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file5.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file5.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file3.txt, file4.txt, file5.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T6": [
+  {
+   "text": "Reading file6.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file6.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file7.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file7.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file8.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file8.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file6.txt, file7.txt, file8.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T7": [
+  {
+   "text": "Reading file9.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file9.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file10.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file10.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file1.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file1.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file9.txt, file10.txt, file1.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T8": [
+  {
+   "text": "Reading file2.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file2.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file3.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file3.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file4.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file4.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file2.txt, file3.txt, file4.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T9": [
+  {
+   "text": "Reading file5.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file5.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file6.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file6.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file7.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file7.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file5.txt, file6.txt, file7.txt; each file lists numbered lines of project notes."
+  }
+ ],
+ "T10": [
+  {
+   "text": "Reading file8.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file8.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file9.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file9.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Reading file10.txt.",
+   "tools": [
+    {
+     "name": "read_file",
+     "input": {
+      "file_path": "/tmp/proj/file10.txt"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Read file8.txt, file9.txt, file10.txt; each file lists numbered lines of project notes."
+  }
+ ]
+}

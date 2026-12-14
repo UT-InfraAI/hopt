@@ -1,0 +1,25 @@
+{
+  "case_id": "CASE-004",
+  "url": "https://github.com/HKUDS/nanobot/pull/3793",
+  "repo": "HKUDS/nanobot",
+  "kind": "pull",
+  "fix_commit": "2d17a095dc424829bd1b268968d11f549cfb05ca",
+  "pre_fix_commit": "b2ac609bb560a6856afd8c4d4868f6f0ae9c22ce",
+  "merged": true,
+  "files": [
+    {
+      "path": "nanobot/providers/openai_codex_provider.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/providers/test_openai_codex_provider.py",
+      "additions": 50,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 69
+}

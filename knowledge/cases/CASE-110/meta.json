@@ -1,0 +1,106 @@
+{
+  "case_id": "CASE-110",
+  "url": "https://github.com/openai/codex/pull/55587",
+  "repo": "openai/codex",
+  "kind": "pull",
+  "fix_commit": "ab6095dde0040bb8cdf8592acb89c344e5f27a56",
+  "pre_fix_commit": "e8aa7c1678caa9a368243d72bf0e9b7859d97f15",
+  "merged": true,
+  "files": [
+    {
+      "path": "codex-rs/core-api/src/lib.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/agent/control/spawn.rs",
+      "additions": 17,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/client.rs",
+      "additions": 29,
+      "deletions": 12,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/client_tests.rs",
+      "additions": 6,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/codex_delegate.rs",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/guardian/review_session_setup.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/lib.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/session/mod.rs",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/session/session.rs",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/session/tests.rs",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/session/tests/guardian_tests.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "codex-rs/core/src/thread_manager.rs",
+      "additions": 39,
+      "deletions": 10,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/thread_manager_tests.rs",
+      "additions": 5,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/tests/suite/prompt_cache_key.rs",
+      "additions": 73,
+      "deletions": 7,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 651,
+  "title": "Decouple prompt-cache keys from session identity",
+  "mechanism": "Exposes default, custom, and omitted cache-key policies through thread startup. Propagates the policy to child, delegated, and guardian sessions while keeping session identity headers independent.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-013"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-023",
+  "url": "https://github.com/Aider-AI/aider/commit/f2e1e177414bad2a50fb99b73b06d575f722a690",
+  "repo": "Aider-AI/aider",
+  "kind": "commit",
+  "fix_commit": "f2e1e177414bad2a50fb99b73b06d575f722a690",
+  "pre_fix_commit": "8fb0362b479a6ab29e11b0432a7f698b926d0bbb",
+  "merged": true,
+  "files": [
+    {
+      "path": "aider/coders/base_coder.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 13
+}

@@ -1,0 +1,61 @@
+{
+  "case_id": "CASE-019",
+  "url": "https://github.com/QwenLM/qwen-code/pull/6268",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": null,
+  "pre_fix_commit": null,
+  "merged": false,
+  "files": [
+    {
+      "path": "packages/core/src/config/config.ts",
+      "additions": 16,
+      "deletions": 18,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/dispatch.test.ts",
+      "additions": 236,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/dispatch.ts",
+      "additions": 242,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-names.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-search.test.ts",
+      "additions": 59,
+      "deletions": 112,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/tool-search.ts",
+      "additions": 24,
+      "deletions": 115,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/utils/environmentContext.ts",
+      "additions": 5,
+      "deletions": 3,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 1051
+}

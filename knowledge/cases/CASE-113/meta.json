@@ -1,0 +1,40 @@
+{
+  "case_id": "CASE-113",
+  "url": "https://github.com/can1357/oh-my-pi/pull/3038",
+  "repo": "can1357/oh-my-pi",
+  "kind": "pull",
+  "fix_commit": "83221650f1306939e6db659ddc432163e8a06eb5",
+  "pre_fix_commit": "052b6b0c61343811377700c58eff3ab0d79271c1",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/coding-agent/CHANGELOG.md",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/coding-agent/src/config/append-only-context-mode.ts",
+      "additions": 45,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/coding-agent/test/append-only-context-mode.test.ts",
+      "additions": 50,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 134,
+  "title": "Enable append-only context for local model endpoints",
+  "mechanism": "The automatic context policy failed to enable an existing append-only path for Ollama and local servers, causing repeated full prompt evaluation. The resolver now recognizes those providers and local endpoint addresses.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-003",
+    "RULE-004"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

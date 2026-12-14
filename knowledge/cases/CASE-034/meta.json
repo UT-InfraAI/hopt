@@ -1,0 +1,391 @@
+{
+  "case_id": "CASE-034",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/7560",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "5274216031eeceef1523d78e835c34410e13b376",
+  "pre_fix_commit": "2132206fb5d6b7cbe0abaef6e17a4825bddde409",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/agent-spec.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/api/settings.md",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/capabilities/caching.md",
+      "additions": 94,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/capabilities/overview.md",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/evals/how-to/dataset-management.md",
+      "additions": 2,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "docs/harness/warn-on-cache-busts.md",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/logfire.md",
+      "additions": 4,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/message-history.md",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/anthropic.md",
+      "additions": 18,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/bedrock.md",
+      "additions": 5,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/google.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/openai.md",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/openrouter.md",
+      "additions": 5,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/navigation.yml",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/references/CAPABILITIES-AND-HOOKS.md",
+      "additions": 24,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/references/COMMON-TASKS.md",
+      "additions": 5,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/references/INPUT-AND-HISTORY.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/_cache_health.py",
+      "additions": 50,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/capabilities/__init__.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/capabilities/caching.py",
+      "additions": 53,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/capabilities/instrumentation.py",
+      "additions": 18,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/__init__.py",
+      "additions": 85,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/_prompt_cache.py",
+      "additions": 144,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+      "additions": 136,
+      "deletions": 69,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+      "additions": 96,
+      "deletions": 69,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/fallback.py",
+      "additions": 9,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+      "additions": 106,
+      "deletions": 15,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openrouter.py",
+      "additions": 87,
+      "deletions": 46,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/wrapper.py",
+      "additions": 6,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/profiles/__init__.py",
+      "additions": 61,
+      "deletions": 9,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/_bedrock_model_names.py",
+      "additions": 37,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/anthropic.py",
+      "additions": 10,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/bedrock.py",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/openai.py",
+      "additions": 10,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/openrouter.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+      "additions": 80,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/pydantic_ai_harness/pydantic_ai_harness/warn_on_cache_busts/README.md",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/pydantic_ai_harness/pydantic_ai_harness/warn_on_cache_busts/__init__.py",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/pydantic_ai_harness/pydantic_ai_harness/warn_on_cache_busts/_capability.py",
+      "additions": 30,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "tests/durable_exec/test_durable_exec_compat.py",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/harness/warn_on_cache_busts/test_warn_on_cache_busts.py",
+      "additions": 36,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_anthropic/test_unified_cache_writes_then_reads_real_api[1h].yaml",
+      "additions": 162,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_anthropic/test_unified_cache_writes_then_reads_real_api[default].yaml",
+      "additions": 156,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_bedrock/test_unified_cache_reads_history_after_wide_turn_real_api.yaml",
+      "additions": 1101,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_bedrock/test_unified_cache_writes_then_reads_real_api[1h].yaml",
+      "additions": 153,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_bedrock/test_unified_cache_writes_then_reads_real_api[default].yaml",
+      "additions": 149,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/cassettes/test_openai_prompt_cache/test_openai_responses_unified_cache_e2e.yaml",
+      "additions": 608,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/test_cache.py",
+      "additions": 27,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_anthropic.py",
+      "additions": 240,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_bedrock.py",
+      "additions": 213,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_fallback.py",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_instrumented.py",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_model_request_parameters.py",
+      "additions": 9,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_model_settings_support.py",
+      "additions": 4,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_openai_prompt_cache.py",
+      "additions": 185,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_prompt_cache_retention.py",
+      "additions": 24,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/profiles/test_prompt_cache_outlook.py",
+      "additions": 57,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/profiles/test_resolution_matrix.py",
+      "additions": 59,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_cache_setting.py",
+      "additions": 727,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_capability_combine.py",
+      "additions": 10,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_capability_spec.py",
+      "additions": 45,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_instrumentation_cache_health.py",
+      "additions": 139,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_logfire.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 7157
+}

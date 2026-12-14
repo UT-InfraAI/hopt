@@ -1,0 +1,884 @@
+{
+ "cutoff": "2026-07-01",
+ "cases": [
+  {
+   "case_id": "CASE-001",
+   "label": "defect",
+   "repo": "zylon-ai/private-gpt",
+   "url": "https://github.com/zylon-ai/private-gpt/pull/2271",
+   "pre_fix_commit": "4c0c500bbd34a06feedb52e1d267d9b7b918554b",
+   "fix_commit": "a64f1c9cf088af5d5047126c9099ea4d674cc70c",
+   "fixed_on": "2026-06-16",
+   "pre_fix_date": "2026-06-12",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "private_gpt/components/prompts/prompt_builder.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-003",
+   "label": "defect",
+   "repo": "HKUDS/nanobot",
+   "url": "https://github.com/HKUDS/nanobot/pull/2722",
+   "pre_fix_commit": "17d9d74cccff6278f1d51c57cb4a3cd2488b0429",
+   "fix_commit": "cf56d15bdfb981e52708ee595a11b7bc2a094f7e",
+   "fixed_on": "2026-04-04",
+   "pre_fix_date": "2026-04-04",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "medium",
+   "fix_files": [
+    "nanobot/agent/tools/registry.py",
+    "nanobot/providers/anthropic_provider.py",
+    "nanobot/providers/base.py",
+    "nanobot/providers/openai_compat_provider.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-004",
+   "label": "defect",
+   "repo": "HKUDS/nanobot",
+   "url": "https://github.com/HKUDS/nanobot/pull/3793",
+   "pre_fix_commit": "b2ac609bb560a6856afd8c4d4868f6f0ae9c22ce",
+   "fix_commit": "2d17a095dc424829bd1b268968d11f549cfb05ca",
+   "fixed_on": "2026-05-15",
+   "pre_fix_date": "2026-05-15",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "nanobot/providers/openai_codex_provider.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-006",
+   "label": "opportunity",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/25434",
+   "pre_fix_commit": "07349ce4df74a98678070255f46fcee0f1718ba0",
+   "fix_commit": "8c6b0c9ecdabd67cb22b34e5c294e3f0aba47bbc",
+   "fixed_on": "2026-05-14",
+   "pre_fix_date": "2026-05-14",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "hermes_cli/plugins.py",
+    "run_agent.py",
+    "scripts/release.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-007",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/1201",
+   "pre_fix_commit": "07d70a034595ae3cd7b552ed0cbe0c107eb0e5c3",
+   "fix_commit": "938e887b4ccefb7f14ea5233c008cdb778ce9210",
+   "fixed_on": "2026-03-14",
+   "pre_fix_date": "2026-03-14",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "run_agent.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-008",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/754",
+   "pre_fix_commit": "aaf8f2d2d2db7e7e768cd7ee6563c5bfc86d0355",
+   "fix_commit": "a2d0d071098e935ec9a22fbb12966ff226630bf2",
+   "fixed_on": "2026-03-09",
+   "pre_fix_date": "2026-03-09",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "run_agent.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-009",
+   "label": "opportunity",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/6225",
+   "pre_fix_commit": "18e2eed19e8edd0b6d40e7c1ec1624248ed09a57",
+   "fix_commit": "1a227f07c4eac71f5d5e82c88dfb3c0770705eb3",
+   "fixed_on": "2026-07-04",
+   "pre_fix_date": "2026-07-04",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    "packages/core/src/followup/speculation.ts",
+    "packages/core/src/followup/suggestionGenerator.ts",
+    "packages/core/src/utils/forkedAgent.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-010",
+   "label": "defect",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/4896",
+   "pre_fix_commit": "161c6ec8476a3cd1b6bfeca423826d4b8486d1c0",
+   "fix_commit": "9b4ba60e7ca2ccc58b77e19f500694d8102bcc82",
+   "fixed_on": "2026-06-12",
+   "pre_fix_date": "2026-06-12",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "broad",
+   "fix_files": [
+    "packages/cli/src/nonInteractiveCliCommands.ts",
+    "packages/cli/src/ui/hooks/slashCommandProcessor.ts",
+    "packages/core/src/agents/background-agent-resume.ts",
+    "packages/core/src/agents/runtime/agent-core.ts",
+    "packages/core/src/config/config.ts",
+    "packages/core/src/core/client.ts",
+    "packages/core/src/core/coreToolScheduler.ts",
+    "packages/core/src/skills/skill-manager.ts",
+    "packages/core/src/tools/skill-utils.ts",
+    "packages/core/src/tools/skill.ts",
+    "packages/core/src/utils/environmentContext.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-012",
+   "label": "opportunity",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/8464",
+   "pre_fix_commit": "2bd5c941110de41a3de4bb09a1ff10e13e462c58",
+   "fix_commit": "32e27415779226b23174a3b0aa6c04e094f1aca2",
+   "fixed_on": "2026-08-04",
+   "pre_fix_date": "2026-08-04",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "docs/users/configuration/settings.md",
+    "packages/cli/src/config/settingsSchema.ts",
+    "packages/core/src/core/client.ts",
+    "packages/core/src/services/microcompaction/microcompact.ts",
+    "packages/vscode-ide-companion/schemas/settings.schema.json"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-013",
+   "label": "opportunity",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/8339",
+   "pre_fix_commit": "c0f5bed530c5fbe7e3165c0f71eab3bca8e8496d",
+   "fix_commit": "258476493054178f875c0839067f4c7f8184d2ca",
+   "fixed_on": "2026-08-02",
+   "pre_fix_date": "2026-08-02",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "docs/design/chat-compression-cache-sharing.md",
+    "packages/core/src/core/anthropicContentGenerator/anthropicContentGenerator.ts",
+    "packages/core/src/core/baseLlmClient.ts",
+    "packages/core/src/core/geminiChat.ts",
+    "packages/core/src/core/openaiContentGenerator/prefix-caching.ts",
+    "packages/core/src/services/chatCompressionService.ts",
+    "packages/core/src/telemetry/types.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-014",
+   "label": "defect",
+   "repo": "openclaw/openclaw",
+   "url": "https://github.com/openclaw/openclaw/pull/20597",
+   "pre_fix_commit": "ff3a7e563545df532759e5cf4d747a4ba61b1748",
+   "fix_commit": "4b7d89100eef2f7ccdf5b534c2d289660e0f8241",
+   "fixed_on": "2026-02-19",
+   "pre_fix_date": "2026-02-19",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "CHANGELOG.md",
+    "src/auto-reply/reply/inbound-meta.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-015",
+   "label": "defect",
+   "repo": "anomalyco/opencode",
+   "url": "https://github.com/anomalyco/opencode/pull/5550",
+   "pre_fix_commit": "f492122d590030d20ae8445596f77ebfc00eb9ec",
+   "fix_commit": "e2f14cab65262a4a6cb4e91f2432c84dbe4bbd87",
+   "fixed_on": "2025-12-15",
+   "pre_fix_date": "2025-12-15",
+   "pre_fix_is_parent": false,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "packages/opencode/src/session/llm.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-016",
+   "label": "defect",
+   "repo": "anomalyco/opencode",
+   "url": "https://github.com/anomalyco/opencode/pull/13559",
+   "pre_fix_commit": "1e25df21a2db1efb60b51fa4e13ae79b6606d5af",
+   "fix_commit": "179c40749d759e2b56cfa4abc49b587373540851",
+   "fixed_on": "2026-02-14",
+   "pre_fix_date": "2026-02-14",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "packages/opencode/src/tool/websearch.ts",
+    "packages/opencode/src/tool/websearch.txt"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-017",
+   "label": "defect",
+   "repo": "anomalyco/opencode",
+   "url": "https://github.com/anomalyco/opencode/pull/19487",
+   "pre_fix_commit": "48326e8d9ca5648b6ab1ee15f0374434be56c4d4",
+   "fix_commit": "15a8c22a263b072a23e2fc0b2e840b2e12c220aa",
+   "fixed_on": "2026-03-28",
+   "pre_fix_date": "2026-03-28",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "packages/opencode/src/tool/bash.ts",
+    "packages/opencode/src/tool/bash.txt"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-018",
+   "label": "defect",
+   "repo": "anomalyco/opencode",
+   "url": "https://github.com/anomalyco/opencode/pull/22957",
+   "pre_fix_commit": "dbe2ff52b25abf8cdeb878aa32614be22f28131f",
+   "fix_commit": "cb18f2ef407c49e7e91e03f0b7c4a72c2d4d05c1",
+   "fixed_on": "2026-04-16",
+   "pre_fix_date": "2026-04-16",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "packages/opencode/src/provider/transform.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-020",
+   "label": "defect",
+   "repo": "cline/cline",
+   "url": "https://github.com/cline/cline/pull/12928",
+   "pre_fix_commit": "f2ac1ef10a8599c9b13c49fc7ed843036dbca719",
+   "fix_commit": "9b5dcc640528f78d9cac71b566eb52542a83ba45",
+   "fixed_on": "2026-08-05",
+   "pre_fix_date": "2026-08-05",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "sdk/packages/llms/src/providers/ai-sdk.ts",
+    "sdk/packages/llms/src/providers/builtins.ts",
+    "sdk/packages/llms/src/providers/routing/bedrock-cache-point.ts",
+    "sdk/packages/shared/src/llms/gateway.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-024",
+   "label": "opportunity",
+   "repo": "Aider-AI/aider",
+   "url": "https://github.com/Aider-AI/aider/commit/8b6b5584835edbddcedd7e43daa344a7fa549614",
+   "pre_fix_commit": "90e42045df8c4727fe4acdd701b3d7dfe02b9b62",
+   "fix_commit": "8b6b5584835edbddcedd7e43daa344a7fa549614",
+   "fixed_on": "2024-10-01",
+   "pre_fix_date": "2024-10-01",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "aider/repomap.py"
+   ],
+   "language": null
+  },
+  {
+   "case_id": "CASE-025",
+   "label": "opportunity",
+   "repo": "SWE-agent/SWE-agent",
+   "url": "https://github.com/SWE-agent/SWE-agent/commit/b1840d80898d12cb75cf860b75b29da45d8637bb",
+   "pre_fix_commit": "fb8f096d3de6f0b2b43aeeebe7604ebbaf6148fd",
+   "fix_commit": "b1840d80898d12cb75cf860b75b29da45d8637bb",
+   "fixed_on": "2025-02-13",
+   "pre_fix_date": "2025-02-13",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "sweagent/agent/history_processors.py"
+   ],
+   "language": null
+  },
+  {
+   "case_id": "CASE-026",
+   "label": "defect",
+   "repo": "vercel/ai",
+   "url": "https://github.com/vercel/ai/pull/16578",
+   "pre_fix_commit": "a193137a1513e385bf39cdd43eb0341797016601",
+   "fix_commit": "ecfeb6f7b49acc0a3ae73354f6c72ed077bea495",
+   "fixed_on": "2026-07-02",
+   "pre_fix_date": "2026-07-02",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    ".changeset/calm-tools-sort.md",
+    "packages/ai/src/generate-text/to-response-messages.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-027",
+   "label": "defect",
+   "repo": "pydantic/pydantic-ai",
+   "url": "https://github.com/pydantic/pydantic-ai/pull/10007",
+   "pre_fix_commit": "f55bfd2d7b190c68ac7f78371f5da89fa9b11164",
+   "fix_commit": "db506e2ede9295885d8691c91d6c415fc717910b",
+   "fixed_on": "2026-10-08",
+   "pre_fix_date": "2026-10-08",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "docs/capabilities/caching.md",
+    "docs/models/openai.md",
+    "pydantic_ai_slim/pydantic_ai/models/openai.py",
+    "pydantic_ai_slim/pydantic_ai/profiles/openai.py",
+    "pydantic_ai_slim/pydantic_ai/settings.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-029",
+   "label": "opportunity",
+   "repo": "langchain-ai/langchain",
+   "url": "https://github.com/langchain-ai/langchain/pull/35969",
+   "pre_fix_commit": "55711b010ba7700e9073511a1575a4fceea2251e",
+   "fix_commit": "043ef0721ad9ea58a3e8d9f65df2e3e6c880434f",
+   "fixed_on": "2026-03-17",
+   "pre_fix_date": "2026-03-17",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "libs/partners/anthropic/langchain_anthropic/middleware/prompt_caching.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-030",
+   "label": "defect",
+   "repo": "langchain-ai/langchain",
+   "url": "https://github.com/langchain-ai/langchain/pull/37057",
+   "pre_fix_commit": "37be34be828856aed5cb72851bad844b555c67bf",
+   "fix_commit": "7a4594b6820983eb652fdc6b180e7f6974c81f75",
+   "fixed_on": "2026-04-28",
+   "pre_fix_date": "2026-04-28",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "medium",
+   "fix_files": [
+    "libs/model-profiles/uv.lock",
+    "libs/partners/anthropic/langchain_anthropic/chat_models.py",
+    "libs/partners/anthropic/langchain_anthropic/middleware/prompt_caching.py",
+    "libs/partners/anthropic/uv.lock"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-031",
+   "label": "defect",
+   "repo": "pydantic/pydantic-ai",
+   "url": "https://github.com/pydantic/pydantic-ai/pull/10513",
+   "pre_fix_commit": "39f2af211fff0c8cf0d3a1c3b4ad6988efa4cc83",
+   "fix_commit": "c9675de73c143315d39a53342f6e4886b74f377f",
+   "fixed_on": "2026-10-16",
+   "pre_fix_date": "2026-10-16",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "docs/capabilities/caching.md",
+    "docs/models/anthropic.md",
+    "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+    "pydantic_ai_slim/pydantic_ai/providers/anthropic.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-101",
+   "label": "defect",
+   "repo": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig/pull/1913",
+   "pre_fix_commit": "13fe2593ec6c49020740e74aab56fa1286c5f2e6",
+   "fix_commit": "547ca895003969dccc48aa56a92b00b79c648f86",
+   "fixed_on": "2026-06-16",
+   "pre_fix_date": "2026-06-12",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "crates/rig-core/src/completion/request.rs",
+    "crates/rig-core/src/tool/mod.rs",
+    "crates/rig-core/src/tool/server.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-102",
+   "label": "defect",
+   "repo": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig/pull/1815",
+   "pre_fix_commit": "82d1e870d4af146afc6bd61e98302d7e3f34f843",
+   "fix_commit": "02548c4e42743d38e422861d954c056c77da4f8d",
+   "fixed_on": "2026-05-25",
+   "pre_fix_date": "2026-05-25",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "crates/rig-core/src/providers/anthropic/completion.rs",
+    "crates/rig-core/src/providers/anthropic/streaming.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-103",
+   "label": "defect",
+   "repo": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig/pull/1830",
+   "pre_fix_commit": "b59e013a2213bcad4b1054518180830367d6f23e",
+   "fix_commit": "e777c1d172a4ba2febde7b4d12a1e5dd9bcdead4",
+   "fixed_on": "2026-06-25",
+   "pre_fix_date": "2026-06-25",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "crates/rig-core/src/providers/openai/responses_api/mod.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-104",
+   "label": "opportunity",
+   "repo": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig/pull/2312",
+   "pre_fix_commit": "d4fdfcf6ce8f97d5d9eaaf1e445a80a584a30691",
+   "fix_commit": "4be867de21ec1b02995baa11014878e878350231",
+   "fixed_on": "2026-08-13",
+   "pre_fix_date": "2026-08-13",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    "crates/rig-core/CHANGELOG.md",
+    "crates/rig-core/src/providers/anthropic/completion.rs",
+    "crates/rig-core/src/providers/anthropic/streaming.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-108",
+   "label": "defect",
+   "repo": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig/pull/1893",
+   "pre_fix_commit": "7661b6b320b0e593dcbc3a8e9ab3677dddb5323a",
+   "fix_commit": "dce54331bb7031d885e6f0843915b7cd0b86b9d3",
+   "fixed_on": "2026-06-11",
+   "pre_fix_date": "2026-06-11",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "broad",
+   "fix_files": [
+    "crates/rig-core/src/completion/request.rs",
+    "crates/rig-core/src/providers/anthropic/completion.rs",
+    "crates/rig-core/src/providers/anthropic/streaming.rs",
+    "crates/rig-core/src/providers/azure.rs",
+    "crates/rig-core/src/providers/cohere/completion.rs",
+    "crates/rig-core/src/providers/deepseek.rs",
+    "crates/rig-core/src/providers/galadriel.rs",
+    "crates/rig-core/src/providers/gemini/completion.rs",
+    "crates/rig-core/src/providers/gemini/interactions_api/mod.rs",
+    "crates/rig-core/src/providers/gemini/interactions_api/streaming.rs",
+    "crates/rig-core/src/providers/groq.rs",
+    "crates/rig-core/src/providers/huggingface/completion.rs",
+    "crates/rig-core/src/providers/hyperbolic.rs",
+    "crates/rig-core/src/providers/llamafile.rs",
+    "crates/rig-core/src/providers/mira.rs",
+    "crates/rig-core/src/providers/mistral/completion.rs",
+    "crates/rig-core/src/providers/moonshot.rs",
+    "crates/rig-core/src/providers/ollama.rs",
+    "crates/rig-core/src/providers/openai/completion/mod.rs",
+    "crates/rig-core/src/providers/openai/responses_api/mod.rs",
+    "crates/rig-core/src/providers/openrouter/completion.rs",
+    "crates/rig-core/src/providers/perplexity.rs",
+    "crates/rig-core/src/providers/together/completion.rs",
+    "crates/rig-core/src/providers/xai/completion.rs",
+    "examples/gemini_deep_research.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-109",
+   "label": "defect",
+   "repo": "openai/codex",
+   "url": "https://github.com/openai/codex/pull/30327",
+   "pre_fix_commit": "328e95110ca6c89d58a8c40ef775a5eb61e3c485",
+   "fix_commit": "d2885dc3cdbaf98a60e7256ec3e7dfdf2381041d",
+   "fixed_on": "2026-06-27",
+   "pre_fix_date": "2026-06-27",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "codex-rs/core/src/context_manager/history_tests.rs",
+    "codex-rs/core/src/context_manager/normalize.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-111",
+   "label": "defect",
+   "repo": "farion1231/cc-switch",
+   "url": "https://github.com/farion1231/cc-switch/pull/2218",
+   "pre_fix_commit": "3ad7d0b1cc9ca46163bbcf85d0b0316027a40421",
+   "fix_commit": "444c123ad0589b4fe5510422e1d13737b8078954",
+   "fixed_on": "2026-04-23",
+   "pre_fix_date": "2026-04-23",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "medium",
+   "fix_files": [
+    "src-tauri/src/lib.rs",
+    "src-tauri/src/provider.rs",
+    "src-tauri/src/proxy/forwarder.rs",
+    "src-tauri/src/proxy/handler_context.rs",
+    "src-tauri/src/proxy/handlers.rs",
+    "src-tauri/src/proxy/providers/claude.rs"
+   ],
+   "language": "Rust"
+  },
+  {
+   "case_id": "CASE-112",
+   "label": "defect",
+   "repo": "vercel/ai",
+   "url": "https://github.com/vercel/ai/pull/17577",
+   "pre_fix_commit": "9218ebe24b78afe44d980d1e7f32ff30f8d6e657",
+   "fix_commit": "33647d7d294e6afdbb7c63afdde2f3543d02c4e6",
+   "fixed_on": "2026-07-21",
+   "pre_fix_date": "2026-07-21",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    ".changeset/tender-tools-remember.md",
+    "packages/ai/src/prompt/convert-to-language-model-prompt.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-113",
+   "label": "defect",
+   "repo": "can1357/oh-my-pi",
+   "url": "https://github.com/can1357/oh-my-pi/pull/3038",
+   "pre_fix_commit": "052b6b0c61343811377700c58eff3ab0d79271c1",
+   "fix_commit": "83221650f1306939e6db659ddc432163e8a06eb5",
+   "fixed_on": "2026-06-19",
+   "pre_fix_date": "2026-06-19",
+   "pre_fix_is_parent": true,
+   "post_cutoff": false,
+   "size": "localized",
+   "fix_files": [
+    "packages/coding-agent/CHANGELOG.md",
+    "packages/coding-agent/src/config/append-only-context-mode.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-114",
+   "label": "defect",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/14255",
+   "pre_fix_commit": "6699eb8324c121991f4d6385aeb603111e54518a",
+   "fix_commit": "93ebc9af5b0975a146a3745469848ce21c7f30f8",
+   "fixed_on": "2026-10-15",
+   "pre_fix_date": "2026-10-15",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "packages/core/src/core/anthropicContentGenerator/converter.ts",
+    "packages/core/src/core/client.ts",
+    "packages/core/src/core/environmentContext.ts",
+    "packages/core/src/core/openaiContentGenerator/provider/dashscope.ts",
+    "packages/core/src/core/openaiContentGenerator/provider/types.ts",
+    "packages/core/src/core/prompts.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-115",
+   "label": "defect",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/13521",
+   "pre_fix_commit": "7078ef95a43beefabc155bbe5e7273ea4e17a0ea",
+   "fix_commit": "a044cc0971094aec3914442b14082fae4edd13a6",
+   "fixed_on": "2026-10-09",
+   "pre_fix_date": "2026-10-09",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "broad",
+   "fix_files": [
+    "docs/design/managed-memory-cache-prefix.md",
+    "docs/design/managed-memory-cache-prefix.zh-CN.md",
+    "packages/cli/src/external-agents/acp-subagent-executor.ts",
+    "packages/cli/src/external-agents/codex-subagent-executor.ts",
+    "packages/cli/src/ui/commands/contextCommand.ts",
+    "packages/cli/src/ui/commands/summaryCommand.ts",
+    "packages/cli/src/ui/hooks/useShowMemoryCommand.ts",
+    "packages/core/src/agents/runtime/agent-core.ts",
+    "packages/core/src/config/config.ts",
+    "packages/core/src/core/anthropicContentGenerator/converter.ts",
+    "packages/core/src/core/client.ts",
+    "packages/core/src/core/llm-chat.ts",
+    "packages/core/src/core/loggingContentGenerator/context-usage-snapshot.ts",
+    "packages/core/src/memory/manager.ts",
+    "packages/core/src/memory/prompt.ts",
+    "packages/core/src/memory/remember.ts",
+    "packages/core/src/memory/request-context.ts",
+    "packages/core/src/services/image-payload-references.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-116",
+   "label": "defect",
+   "repo": "QwenLM/qwen-code",
+   "url": "https://github.com/QwenLM/qwen-code/pull/11640",
+   "pre_fix_commit": "4c072e88a59083e4a4209ff85dcaa9cb28d983ca",
+   "fix_commit": "ee6003f598e3ff0f0e768250a66796d0c95f309c",
+   "fixed_on": "2026-09-12",
+   "pre_fix_date": "2026-09-12",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "packages/core/src/core/llm-content-generator/llm-content-generator.ts",
+    "packages/core/src/core/openaiContentGenerator/pipeline.ts",
+    "packages/core/src/core/openaiContentGenerator/provider/dashscope.ts",
+    "packages/core/src/core/openaiContentGenerator/provider/types.ts",
+    "packages/core/src/services/image-payload-references.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-117",
+   "label": "defect",
+   "repo": "Gentleman-Programming/gentle-shell",
+   "url": "https://github.com/Gentleman-Programming/gentle-shell/pull/2234",
+   "pre_fix_commit": "bba64b56a5e69c3b63b6c08014ef74745226b082",
+   "fix_commit": "cc476b6392b4ff1bc0180e759d3888562f0e809b",
+   "fixed_on": "2026-10-14",
+   "pre_fix_date": "2026-10-14",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    "docs/gentle-shell.md",
+    "extensions/gentle-todo.ts",
+    "lib/shell-todo.ts"
+   ],
+   "language": "TypeScript"
+  },
+  {
+   "case_id": "CASE-118",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/101074",
+   "pre_fix_commit": "26f0de23cfd04787554f8c220af2cf34e1255378",
+   "fix_commit": "2adb1a4ea6e01279f2e4effbca4573fe893fdf19",
+   "fixed_on": "2026-09-02",
+   "pre_fix_date": "2026-09-02",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    "agent/turn_finalizer.py",
+    "run_agent.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-119",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/79161",
+   "pre_fix_commit": "22210107177b63428ef2a8a3a58d2f0eb6566ed6",
+   "fix_commit": "34c3f06f9116329f4bd60d2be70f12df3e57eb39",
+   "fixed_on": "2026-08-05",
+   "pre_fix_date": "2026-08-05",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "agent/auxiliary_client.py",
+    "agent/transports/chat_completions.py",
+    "agent/transports/codex.py",
+    "agent/turn_context.py",
+    "plugins/model-providers/nous/__init__.py",
+    "plugins/model-providers/openrouter/__init__.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-120",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/86733",
+   "pre_fix_commit": "96cdf19a0b3f2bae5f5e204012ee698a335bc415",
+   "fix_commit": "e3fab0437ee50ebe511cec57b9ac36f0c2803268",
+   "fixed_on": "2026-08-15",
+   "pre_fix_date": "2026-08-15",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "medium",
+   "fix_files": [
+    "agent/auxiliary_client.py",
+    "agent/chat_completion_helpers.py",
+    "agent/prompt_cache_scope.py",
+    "agent/transports/chat_completions.py",
+    "agent/transports/codex.py",
+    "agent/turn_context.py"
+   ],
+   "language": "Python"
+  },
+  {
+   "case_id": "CASE-121",
+   "label": "defect",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/139876",
+   "pre_fix_commit": "c80ab024a5c4dc65b136666e5cf4e1d7fbd88f48",
+   "fix_commit": "3ad7f67f5a84de387fa14521a451d27584bfc992",
+   "fixed_on": "2026-10-16",
+   "pre_fix_date": "2026-10-16",
+   "pre_fix_is_parent": true,
+   "post_cutoff": true,
+   "size": "localized",
+   "fix_files": [
+    "agent/transports/codex.py",
+    "gateway/session_cron.py"
+   ],
+   "language": "Python"
+  }
+ ],
+ "excluded": [
+  {
+   "case_id": "CASE-002",
+   "reason": "merged into a feature branch, not the default branch"
+  },
+  {
+   "case_id": "CASE-005",
+   "reason": "engineering report without a public diff"
+  },
+  {
+   "case_id": "CASE-011",
+   "reason": "new tool-discovery feature across 60 files; no single pre-fix defect"
+  },
+  {
+   "case_id": "CASE-019",
+   "reason": "closed unmerged"
+  },
+  {
+   "case_id": "CASE-021",
+   "reason": "new cache-key routing policy across two releases"
+  },
+  {
+   "case_id": "CASE-022",
+   "reason": "reverted the next day"
+  },
+  {
+   "case_id": "CASE-023",
+   "reason": "warmer request correctness (one-token loop), not reuse"
+  },
+  {
+   "case_id": "CASE-028",
+   "reason": "API error on fallback routes, not reuse"
+  },
+  {
+   "case_id": "CASE-032",
+   "reason": "API error on an unsupported endpoint, not reuse"
+  },
+  {
+   "case_id": "CASE-033",
+   "reason": "request validation warnings, not reuse"
+  },
+  {
+   "case_id": "CASE-034",
+   "reason": "provider-aware planner rewrite across 39 files; no single pre-fix defect"
+  },
+  {
+   "case_id": "CASE-035",
+   "reason": "exposes new TTL options; nothing was broken"
+  },
+  {
+   "case_id": "CASE-105",
+   "reason": "new Gemini explicit-cache feature"
+  },
+  {
+   "case_id": "CASE-106",
+   "reason": "repairs the feature added by CASE-105"
+  },
+  {
+   "case_id": "CASE-107",
+   "reason": "new Gemini prefix-reuse feature across 34 files"
+  },
+  {
+   "case_id": "CASE-110",
+   "reason": "new cache-key policy API"
+  },
+  {
+   "case_id": "CASE-122",
+   "reason": "new structured-instruction API across 30 files"
+  },
+  {
+   "case_id": "CASE-123",
+   "reason": "new OpenRouter cache-point support"
+  },
+  {
+   "case_id": "CASE-124",
+   "reason": "exposes settings; nothing was broken"
+  }
+ ]
+}

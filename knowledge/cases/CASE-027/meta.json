@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-027",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/10007",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "db506e2ede9295885d8691c91d6c415fc717910b",
+  "pre_fix_commit": "f55bfd2d7b190c68ac7f78371f5da89fa9b11164",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/capabilities/caching.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/openai.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+      "additions": 52,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/profiles/openai.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/models/test_openai_prompt_cache.py",
+      "additions": 117,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 291
+}

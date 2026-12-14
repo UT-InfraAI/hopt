@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use HOpt in research or engineering work, please cite it as below."
+title: "HOpt: Automated Prompt-Cache Defect Discovery, Reproduction, and Measurement for LLM Agent Harnesses"
+type: software
+authors:
+  - family-names: Park
+    given-names: Eric
+    email: eric.joonyoul.park@gmail.com
+    affiliation: UT-InfraAI
+repository-code: "https://github.com/UT-InfraAI/hopt"
+url: "https://github.com/UT-InfraAI/hopt"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-12"
+keywords:
+  - prompt-caching
+  - kv-cache
+  - llm-agents
+  - automated-testing
+  - performance-engineering
+references:
+  - type: article
+    title: "Silent and Costly: Characterizing and Detecting Prompt-Caching Mis-Integration in LLM Agents"
+    identifiers:
+      - type: other
+        value: "arXiv:2610.34817"
+    year: 2026
+    notes: "Referenced for the RQ2 CacheLint-miss comparison metadata in knowledge/rq2/cachelint-misses.json."

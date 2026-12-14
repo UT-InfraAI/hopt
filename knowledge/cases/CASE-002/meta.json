@@ -1,0 +1,289 @@
+{
+  "case_id": "CASE-002",
+  "url": "https://github.com/HKUDS/nanobot/pull/4891",
+  "repo": "HKUDS/nanobot",
+  "kind": "pull",
+  "fix_commit": "6c8517a63e250c37e408cef561956baa54f36f9b",
+  "pre_fix_commit": "e85c1fea32c4508f562af1f6d7afb4041e78c0a7",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/image-generation.md",
+      "additions": 4,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "docs/python-sdk.md",
+      "additions": 7,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/context.py",
+      "additions": 21,
+      "deletions": 112,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/loop.py",
+      "additions": 72,
+      "deletions": 39,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/memory.py",
+      "additions": 8,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/subagent.py",
+      "additions": 0,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/base.py",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/cli_apps.py",
+      "additions": 20,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/context.py",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/loader.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/long_task.py",
+      "additions": 31,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/mcp.py",
+      "additions": 0,
+      "deletions": 57,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/registry.py",
+      "additions": 15,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/agent/tools/self.py",
+      "additions": 19,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/apps/cli/utils.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/channels/websocket.py",
+      "additions": 0,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/command/builtin.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/runtime_context.py",
+      "additions": 126,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/sdk/clients.py",
+      "additions": 48,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/sdk/types.py",
+      "additions": 25,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/session/manager.py",
+      "additions": 21,
+      "deletions": 24,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/session/webui_turns.py",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/skills/my/SKILL.md",
+      "additions": 1,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/templates/agent/subagent_system.md",
+      "additions": 0,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/utils/image_generation_intent.py",
+      "additions": 0,
+      "deletions": 27,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/webui/mcp_presets_runtime.py",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/webui/transcript.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/webui/ws_http.py",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "tests/agent/test_consolidator.py",
+      "additions": 46,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_context_builder.py",
+      "additions": 13,
+      "deletions": 136,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_context_prompt_cache.py",
+      "additions": 7,
+      "deletions": 66,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_loop_runner_integration.py",
+      "additions": 107,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_loop_save_turn.py",
+      "additions": 59,
+      "deletions": 57,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_runtime_context.py",
+      "additions": 118,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/test_session_manager_history.py",
+      "additions": 88,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/tools/test_self_tool.py",
+      "additions": 36,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/channels/test_websocket_http_routes.py",
+      "additions": 41,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cli_apps/test_tool.py",
+      "additions": 31,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/test_nanobot_facade.py",
+      "additions": 81,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/utils/test_image_generation_intent.py",
+      "additions": 0,
+      "deletions": 25,
+      "is_test": true
+    },
+    {
+      "path": "tests/webui/test_mcp_presets_runtime.py",
+      "additions": 0,
+      "deletions": 70,
+      "is_test": true
+    },
+    {
+      "path": "webui/src/hooks/useNanobotStream.ts",
+      "additions": 0,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "webui/src/lib/nanobot-client.ts",
+      "additions": 0,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "webui/src/lib/types.ts",
+      "additions": 0,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "webui/src/tests/nanobot-client.test.ts",
+      "additions": 0,
+      "deletions": 27,
+      "is_test": true
+    },
+    {
+      "path": "webui/src/tests/useNanobotStream.test.tsx",
+      "additions": 0,
+      "deletions": 25,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 2984
+}

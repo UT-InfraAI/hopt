@@ -1,0 +1,22 @@
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+.pytest_cache/
+.DS_Store
+coverage/
+runs/
+work/
+output/
+/docs/findings.md
+/evidence/
+cli/bin/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Upstream third-party diffs and datasets fetched on demand (not vendored in git)
+knowledge/cases/*/fix.diff
+knowledge/rq2/cachelint-fixes/
+knowledge/rq2/cachelint-pr-defects.jsonl

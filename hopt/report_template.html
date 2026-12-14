@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cache sweep: __TITLE__</title>
+<style>
+  :root { color-scheme: light dark; --muted: #888; --line: #8884; --bad: #c0392b; --ok: #27ae60; }
+  body { font: 14px/1.5 -apple-system, system-ui, sans-serif; margin: 2rem auto; max-width: 1200px; padding: 0 1rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid var(--line); padding: .35rem .5rem; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .muted { color: var(--muted); }
+  .bad { color: var(--bad); }
+  .tag { display: inline-block; padding: 0 .4rem; border: 1px solid var(--line); border-radius: 4px; margin-right: .3rem; font-size: 12px; }
+  pre { white-space: pre-wrap; background: #8881; padding: .5rem; border-radius: 4px; }
+  nav { margin-bottom: 1rem; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.15rem; margin-top: 1.5rem; }
+  .cols { display: grid; gap: 1rem; }
+</style>
+</head>
+<body>
+<nav><a href="#/">Summary</a></nav>
+<main id="app"></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent);
+const MODES = DATA.modes;
+const app = document.getElementById("app");
+
+function el(tag, attrs, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs || {})) {
+    if (key === "class") node.className = value; else node.setAttribute(key, value);
+  }
+  for (const child of children.flat()) {
+    if (child === null || child === undefined) continue;
+    node.append(child instanceof Node ? child : document.createTextNode(String(child)));
+  }
+  return node;
+}
+const link = (href, text) => el("a", {href}, text);
+const harness = name => DATA.harnesses.find(h => h.name === name);
+const allCandidates = h => Object.values(h.modes).flatMap(m => m.candidates);
+const rungText = c => c.rung === 0 ? "0" : "unverified";
+const stagesOf = c => (harness(c.harness).stages || {})[c.id] || {};
+function stageText(c) {
+  const s = stagesOf(c);
+  if (s.measure && s.measure.status === "measured") return "measured · Δ " + s.measure.weighted_delta + " weighted tokens";
+  if (s.repro) return s.repro.reproduced === "yes" ? "reproduced" : "not reproduced";
+  if (s.verify) return s.verify.verdict === "keep" ? "kept · " + s.verify.upstream : "rejected";
+  return s.triage ? "triaged" : "";
+}
+
+function summary() {
+  const head = ["Harness", "Lang", "Stars", "Case source", ...MODES.map(m => m + " (rung 0 / unverified)"),
+                "Kept / rejected / reproduced / measured",
+                "Opportunity / defect", "Debate refuted / contested", "Errors"];
+  const rows = DATA.harnesses.map(h => {
+    const all = allCandidates(h);
+    const debate = (h.modes.debate || {candidates: []}).candidates;
+    const errors = Object.entries(h.status.errors || {}).map(([k, v]) => k + ": " + v).join("; ");
+    return el("tr", {},
+      el("td", {}, link("#/h/" + encodeURIComponent(h.name), h.name), " ", h.repo ? el("span", {class: "muted"}, h.repo) : null),
+      el("td", {}, h.language || ""), el("td", {class: "num"}, h.stars ?? ""), el("td", {}, h.case_source ? "yes" : ""),
+      MODES.map(m => el("td", {class: "num"}, h.modes[m]
+        ? h.modes[m].candidates.filter(c => c.rung === 0).length + " / " + h.modes[m].candidates.filter(c => c.rung !== 0).length
+        : "–")),
+      el("td", {class: "num"}, (() => {
+        const st = Object.values(h.stages || {});
+        return [st.filter(x => x.verify && x.verify.verdict === "keep").length,
+                st.filter(x => x.verify && x.verify.verdict === "reject").length,
+                st.filter(x => x.repro && x.repro.reproduced === "yes").length,
+                st.filter(x => x.measure && x.measure.status === "measured").length].join(" / ");
+      })()),
+      el("td", {class: "num"}, all.filter(c => c.finding.kind === "opportunity").length + " / " + all.filter(c => c.finding.kind === "defect").length),
+      el("td", {class: "num"}, debate.filter(c => c.debate && c.debate.status === "refuted").length + " / " +
+                              debate.filter(c => c.debate && c.debate.status === "contested").length),
+      el("td", {class: errors ? "bad" : ""}, errors));
+  });
+  const costs = MODES.map(m => {
+    const runs = DATA.harnesses.map(h => h.modes[m]).filter(Boolean);
+    const cost = runs.reduce((s, r) => s + r.cost_usd, 0), tokens = runs.reduce((s, r) => s + r.codex_tokens, 0);
+    const sessions = runs.reduce((s, r) => s + r.sessions, 0);
+    return el("tr", {}, el("td", {}, m), el("td", {class: "num"}, runs.length), el("td", {class: "num"}, sessions),
+              el("td", {class: "num"}, "$" + cost.toFixed(2)), el("td", {class: "num"}, tokens.toLocaleString()));
+  });
+  return [el("h1", {}, "Cache sweep: " + document.title.replace("Cache sweep: ", "")),
+          el("table", {}, el("tr", {}, head.map(t => el("th", {}, t))), rows),
+          el("h2", {}, "Cost by mode"),
+          el("table", {}, el("tr", {}, ["Mode", "Harnesses", "Sessions", "Claude CLI-equivalent", "Codex tokens"].map(t => el("th", {}, t))), costs)];
+}
+
+function candidateRow(c) {
+  const d = c.debate;
+  return el("tr", {},
+    el("td", {}, link("#/c/" + encodeURIComponent(c.id), c.finding.title)),
+    el("td", {}, c.finding.kind), el("td", {}, rungText(c)),
+    el("td", {}, stageText(c)),
+    el("td", {}, d ? d.gate + " · " + d.status : ""),
+    el("td", {}, c.group_title ? (c.group_rank ? "#" + c.group_rank + " " : "") + c.group_title : (c.group || "")));
+}
+
+function harnessView(name) {
+  const h = harness(name);
+  if (!h) return el("p", {}, "Unknown harness.");
+  return [el("h1", {}, h.name), el("p", {}, link("#/compare/" + encodeURIComponent(h.name), "Compare modes")),
+    Object.entries(h.status.errors || {}).map(([k, v]) => el("p", {class: "bad"}, k + ": " + v)),
+    MODES.filter(m => h.modes[m]).map(m => [
+      el("h2", {}, m + " (" + h.modes[m].candidates.length + ")"),
+      el("table", {}, el("tr", {}, ["Title", "Kind", "Rung", "Verification", "Debate", "Group"].map(t => el("th", {}, t))),
+         [...h.modes[m].candidates].sort((a, b) => (a.group_rank ?? 1e9) - (b.group_rank ?? 1e9)).map(candidateRow))])];
+}
+
+function field(label, value) {
+  if (value === null || value === undefined || (Array.isArray(value) && !value.length)) return null;
+  return [el("h2", {}, label), Array.isArray(value) ? el("ul", {}, value.map(v => el("li", {}, v))) : el("p", {}, value)];
+}
+
+function citation(e) {
+  return [el("div", {class: "muted"}, e.path + ":" + e.start_line + "-" + e.end_line), el("pre", {}, e.quote)];
+}
+
+function candidateView(id) {
+  const c = DATA.harnesses.flatMap(allCandidates).find(x => x.id === id);
+  if (!c) return el("p", {}, "Unknown candidate.");
+  const f = c.finding, d = c.debate;
+  return [el("p", {}, link("#/h/" + encodeURIComponent(c.harness), "← " + c.harness)),
+    el("h1", {}, f.title),
+    el("p", {}, el("span", {class: "tag"}, f.kind), el("span", {class: "tag"}, c.mode),
+       el("span", {class: "tag"}, "rung " + rungText(c)), f.rule_ids.map(r => el("span", {class: "tag"}, r))),
+    c.rung_reason ? el("p", {class: "bad"}, c.rung_reason) : null,
+    field("Mechanism", f.mechanism), field("Proposal", f.proposal),
+    el("h2", {}, "Evidence"), f.evidence.map(citation),
+    field("Expected effect", f.expected_effect), field("Preconditions", f.preconditions),
+    field("Validation", f.validation), field("Unknowns", f.unknowns), field("Falsification", f.falsification),
+    verifySection(stagesOf(c)), reproSection(stagesOf(c)), measureSection(stagesOf(c)),
+    d ? [el("h2", {}, "Debate"),
+         el("p", {}, "Gate: " + d.gate + " · status: " + d.status + (d.verdict ? " · skeptic verdict: " + d.verdict : "")),
+         d.rebuttal ? [el("h3", {}, "Skeptic"), el("p", {}, d.rebuttal), (d.rebuttal_evidence || []).map(citation)] : null,
+         d.reply ? [el("h3", {}, d.concede ? "Proposer conceded" : "Proposer reply"), el("p", {}, d.reply)] : null] : null,
+    c.citation_adjustments.length ? field("Citation adjustments", c.citation_adjustments.map(a => a.path + " " + a.old_lines + " → " + a.new_lines)) : null];
+}
+
+function verifySection(s) {
+  const v = s.verify;
+  if (!v) return [el("h2", {}, "Verification"), el("p", {class: "muted"}, "Not verified.")];
+  return [el("h2", {}, "Verification: " + v.verdict),
+    el("p", {}, "reachable " + v.reachable + " · mechanism " + v.mechanism_holds + " · intended " + v.intended +
+                " · upstream " + v.upstream + (v.upstream_ref ? " (" + v.upstream_ref + ")" : "")),
+    el("p", {}, v.reason), field("Trigger", v.trigger), field("Frequency", v.frequency),
+    field("Overstated claims", v.exaggerations), field("Unverified provider assumptions", v.unverified_provider_assumptions),
+    v.entry_path.length ? [el("h3", {}, "Entry path: " + v.entry_point), v.entry_path.map(citation)] : null];
+}
+
+function reproSection(s) {
+  const r = s.repro;
+  if (!r) return [el("h2", {}, "Test results"), el("p", {class: "muted"}, "Not reproduced.")];
+  return [el("h2", {}, "Test results: reproduced " + r.reproduced),
+    field("Test files", r.test_files), field("Command", r.test_command),
+    r.test_output ? el("pre", {}, r.test_output) : null, field("Fix", r.fix_summary), field("Notes", r.notes),
+    el("p", {class: "muted"}, "Diff and request bodies: " + r.folder)];
+}
+
+function measureSection(s) {
+  const m = s.measure;
+  if (!m) return [el("h2", {}, "Impact"), el("p", {class: "muted"}, "Not measured.")];
+  if (m.status !== "measured") return [el("h2", {}, "Impact"), el("p", {class: "muted"}, m.status + ": " + m.reason)];
+  const row = arm => el("tr", {}, el("td", {}, arm), ["input", "write", "read", "output"].map(k => el("td", {class: "num"}, m.totals[arm][k])),
+                        el("td", {class: "num"}, m.weighted[arm].toFixed(0)), el("td", {class: "num"}, "$" + m.cost_usd[arm]));
+  return [el("h2", {}, "Impact (" + m.model + ")"),
+    el("p", {}, "Weighted token saving per scenario: " + m.weighted_delta + " (" + m.saving_pct + "%)"),
+    m.pad_tokens == null ? null : el("p", {class: "muted"}, "Weighted input and savings exclude measurement padding. Cost estimates include padding and output."),
+    el("table", {}, el("tr", {}, ["Arm", "Input", "Cache write", "Cache read", "Output", "Weighted", "Cost"].map(x => el("th", {}, x))),
+       row("bug"), row("fixed"))];
+}
+
+function overlaps(a, b) {
+  return a.finding.evidence.some(x => b.finding.evidence.some(y => x.path === y.path && Math.abs(x.start_line - y.start_line) <= 15));
+}
+
+function compareView(name) {
+  const h = harness(name);
+  if (!h) return el("p", {}, "Unknown harness.");
+  const modes = MODES.filter(m => h.modes[m]);
+  const clusters = [];
+  for (const m of modes) for (const c of h.modes[m].candidates) {
+    const cluster = clusters.find(k => Object.values(k).flat().some(o => overlaps(o, c)));
+    if (cluster) (cluster[m] = cluster[m] || []).push(c); else clusters.push({[m]: [c]});
+  }
+  return [el("p", {}, link("#/h/" + encodeURIComponent(h.name), "← " + h.name)), el("h1", {}, "Mode comparison: " + h.name),
+    el("p", {class: "muted"}, "Rows group candidates whose citations share a file within 15 lines."),
+    el("table", {}, el("tr", {}, modes.map(m => el("th", {}, m))),
+       clusters.map(k => el("tr", {}, modes.map(m => el("td", {}, (k[m] || []).map(c =>
+         el("div", {}, link("#/c/" + encodeURIComponent(c.id), c.finding.title), " ",
+            el("span", {class: "muted"}, rungText(c) + (c.debate ? " · " + c.debate.status : "")))))))))];
+}
+
+function render() {
+  const parts = (location.hash || "#/").slice(2).split("/");
+  const value = decodeURIComponent(parts.slice(1).join("/"));
+  const screens = {h: harnessView, c: candidateView, compare: compareView};
+  app.replaceChildren(...[(screens[parts[0]] || summary)(value)].flat(Infinity).filter(Boolean));
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "case_id": "CASE-109",
+  "url": "https://github.com/openai/codex/pull/30327",
+  "repo": "openai/codex",
+  "kind": "pull",
+  "fix_commit": "d2885dc3cdbaf98a60e7256ec3e7dfdf2381041d",
+  "pre_fix_commit": "328e95110ca6c89d58a8c40ef775a5eb61e3c485",
+  "merged": true,
+  "files": [
+    {
+      "path": "codex-rs/core/src/context_manager/history_tests.rs",
+      "additions": 43,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/src/context_manager/normalize.rs",
+      "additions": 26,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/tests/suite/client.rs",
+      "additions": 101,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 277,
+  "title": "Stabilize synthesized aborted-tool-output IDs",
+  "mechanism": "Prompt normalization derives synthetic output IDs from their source call IDs. Rebuilding a prompt for retries or resume therefore avoids introducing fresh identities into otherwise equivalent history.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-003"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

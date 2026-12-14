@@ -1,0 +1,37 @@
+{
+  "case_id": "CASE-021",
+  "url": "https://github.com/openai/codex/pull/33035",
+  "repo": "openai/codex",
+  "kind": "pull",
+  "fix_commit": "4aa950d456c6c90174d3269d7eaab4a2823e5889",
+  "pre_fix_commit": "7790524d6bc79ee3be03ce68941d030684a7b5c0",
+  "merged": true,
+  "files": [
+    {
+      "path": "codex-rs/core/src/client.rs",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "codex-rs/core/tests/suite/client.rs",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "codex-rs/core/tests/suite/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "codex-rs/core/tests/suite/prompt_cache_key.rs",
+      "additions": 160,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 217
+}

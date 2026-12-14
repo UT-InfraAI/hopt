@@ -1,0 +1,55 @@
+{
+  "case_id": "CASE-012",
+  "url": "https://github.com/QwenLM/qwen-code/pull/8464",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "32e27415779226b23174a3b0aa6c04e094f1aca2",
+  "pre_fix_commit": "2bd5c941110de41a3de4bb09a1ff10e13e462c58",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/users/configuration/settings.md",
+      "additions": 15,
+      "deletions": 15,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/config/settingsSchema.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/client.test.ts",
+      "additions": 63,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.ts",
+      "additions": 11,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/microcompaction/microcompact.test.ts",
+      "additions": 490,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/microcompaction/microcompact.ts",
+      "additions": 68,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "packages/vscode-ide-companion/schemas/settings.schema.json",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 909
+}

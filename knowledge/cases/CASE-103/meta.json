@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-103",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/1830",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "e777c1d172a4ba2febde7b4d12a1e5dd9bcdead4",
+  "pre_fix_commit": "b59e013a2213bcad4b1054518180830367d6f23e",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-core/src/providers/openai/responses_api/mod.rs",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "tests/providers/openai/cassette/responses_input_item.rs",
+      "additions": 36,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 61,
+  "title": "Preserve Responses cache parameters",
+  "mechanism": "Adds request serialization support for prompt_cache_key and prompt_cache_retention supplied through additional_params, allowing those controls to reach OpenAI Responses.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

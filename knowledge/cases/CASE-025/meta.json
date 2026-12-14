@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-025",
+  "url": "https://github.com/SWE-agent/SWE-agent/commit/b1840d80898d12cb75cf860b75b29da45d8637bb",
+  "repo": "SWE-agent/SWE-agent",
+  "kind": "commit",
+  "fix_commit": "b1840d80898d12cb75cf860b75b29da45d8637bb",
+  "pre_fix_commit": "fb8f096d3de6f0b2b43aeeebe7604ebbaf6148fd",
+  "merged": true,
+  "files": [
+    {
+      "path": "sweagent/agent/history_processors.py",
+      "additions": 17,
+      "deletions": 5,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 48
+}

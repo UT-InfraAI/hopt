@@ -1,0 +1,322 @@
+[
+ {
+  "name": "cl-opencode-5550",
+  "repo": "anomalyco/opencode",
+  "url": "https://github.com/anomalyco/opencode.git",
+  "commit": "f492122d590030d20ae8445596f77ebfc00eb9ec",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "opencode#5550",
+   "before": "2025-12-15",
+   "hide_numbers": [
+    5550
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-goose-8739",
+  "repo": "aaif-goose/goose",
+  "url": "https://github.com/aaif-goose/goose.git",
+  "commit": "bced4ea5ec29aa2632e86cf94dc46daeb3591d06",
+  "language": "Rust",
+  "case_source": true,
+  "eval": {
+   "case_id": "goose#8739",
+   "before": "2026-05-07",
+   "hide_numbers": [
+    8739
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openhands-7781",
+  "repo": "OpenHands/OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands.git",
+  "commit": "e2bb69908ac80525a8b50671a1589fbf8d1bcf95",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "OpenHands#7781",
+   "before": "2025-04-11",
+   "hide_numbers": [
+    7781
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-hermes-agent-754",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent.git",
+  "commit": "aaf8f2d2d2db7e7e768cd7ee6563c5bfc86d0355",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "hermes-agent#754",
+   "before": "2026-03-09",
+   "hide_numbers": [
+    754
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-58038",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "300fb36879c2efbe93c98d36067aacf4cdabd818",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#58038",
+   "before": "2026-04-04",
+   "hide_numbers": [
+    58038
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-61236",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "2d2824874e58ce8dc67201f4c04d965396c58c64",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#61236",
+   "before": "2026-04-05",
+   "hide_numbers": [
+    61236
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-35177",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "174eeea76ce2ee34744a2fc57e093811313affb3",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#35177",
+   "before": "2026-03-05",
+   "hide_numbers": [
+    35177
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-59054",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "b0e1551eb870b21abbf39e41cd953d85294c6f2b",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#59054",
+   "before": "2026-04-04",
+   "hide_numbers": [
+    59054
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-58036",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "d01cb5ecc643d9640f990440878951cdcd5de25b",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#58036",
+   "before": "2026-04-04",
+   "hide_numbers": [
+    58036
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-60691",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "30ba837a7b4a157d25d1e335c00d414f5e5fe141",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#60691",
+   "before": "2026-04-04",
+   "hide_numbers": [
+    60691
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-61797",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "8818184da05d76baca386be127a56238ae7f7628",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#61797",
+   "before": "2026-04-06",
+   "hide_numbers": [
+    61797
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-49237",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "79f7dbfd6ecd0c3a607ed9516eca07e5224c3a72",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#49237",
+   "before": "2026-03-17",
+   "hide_numbers": [
+    49237
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-48753",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "57204b4fa9deff99b3bbae4fa76636bea7096704",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#48753",
+   "before": "2026-03-17",
+   "hide_numbers": [
+    48753
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-60603",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "b8021d67094f9b38c9d863e1e96ad024857506f4",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#60603",
+   "before": "2026-04-04",
+   "hide_numbers": [
+    60603
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-64468",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "7f071a6a8eaa90f92b847e47c7a0cf2422523d52",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#64468",
+   "before": "2026-04-12",
+   "hide_numbers": [
+    64468
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-openclaw-34794",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw.git",
+  "commit": "498948581a673b1fe13d18c42ab3882b90819796",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "openclaw#34794",
+   "before": "2026-03-05",
+   "hide_numbers": [
+    34794
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-autogpt-12866",
+  "repo": "Significant-Gravitas/AutoGPT",
+  "url": "https://github.com/Significant-Gravitas/AutoGPT.git",
+  "commit": "f238c153a5bb445a99d1cd71228783584db08e39",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "AutoGPT#12866",
+   "before": "2026-04-21",
+   "hide_numbers": [
+    12866
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-autogpt-12758",
+  "repo": "Significant-Gravitas/AutoGPT",
+  "url": "https://github.com/Significant-Gravitas/AutoGPT.git",
+  "commit": "b3a58389e58a0571fb724dea0fb07c9ae97d87c5",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "AutoGPT#12758",
+   "before": "2026-04-14",
+   "hide_numbers": [
+    12758
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-nanobot-3711",
+  "repo": "HKUDS/nanobot",
+  "url": "https://github.com/HKUDS/nanobot.git",
+  "commit": "73a8d8a8755aa5af422d3217c281f795580bb4b2",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "nanobot#3711",
+   "before": "2026-05-09",
+   "hide_numbers": [
+    3711
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "cl-nanobot-1126",
+  "repo": "HKUDS/nanobot",
+  "url": "https://github.com/HKUDS/nanobot.git",
+  "commit": "87a2084ee2556a137ddefe786e19ac24882338d8",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "nanobot#1126",
+   "before": "2026-02-24",
+   "hide_numbers": [
+    1126
+   ],
+   "through": "verify"
+  }
+ }
+]

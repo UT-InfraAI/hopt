@@ -1,0 +1,274 @@
+[
+ {
+  "name": "case-009__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "18e2eed19e8edd0b6d40e7c1ec1624248ed09a57",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-009",
+   "before": "2026-07-04",
+   "hide_numbers": [
+    6225
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-012__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "2bd5c941110de41a3de4bb09a1ff10e13e462c58",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-012",
+   "before": "2026-08-04",
+   "hide_numbers": [
+    8464
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-013__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "c0f5bed530c5fbe7e3165c0f71eab3bca8e8496d",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-013",
+   "before": "2026-08-02",
+   "hide_numbers": [
+    8339
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-020__cline__cline",
+  "repo": "cline/cline",
+  "url": "https://github.com/cline/cline.git",
+  "commit": "f2ac1ef10a8599c9b13c49fc7ed843036dbca719",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-020",
+   "before": "2026-08-05",
+   "hide_numbers": [
+    12928
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-026__vercel__ai",
+  "repo": "vercel/ai",
+  "url": "https://github.com/vercel/ai.git",
+  "commit": "a193137a1513e385bf39cdd43eb0341797016601",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-026",
+   "before": "2026-07-02",
+   "hide_numbers": [
+    16578
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-027__pydantic__pydantic-ai",
+  "repo": "pydantic/pydantic-ai",
+  "url": "https://github.com/pydantic/pydantic-ai.git",
+  "commit": "f55bfd2d7b190c68ac7f78371f5da89fa9b11164",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-027",
+   "before": "2026-10-08",
+   "hide_numbers": [
+    10007
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-031__pydantic__pydantic-ai",
+  "repo": "pydantic/pydantic-ai",
+  "url": "https://github.com/pydantic/pydantic-ai.git",
+  "commit": "39f2af211fff0c8cf0d3a1c3b4ad6988efa4cc83",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-031",
+   "before": "2026-10-16",
+   "hide_numbers": [
+    10513
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-104__0xplaygrounds__rig",
+  "repo": "0xPlaygrounds/rig",
+  "url": "https://github.com/0xPlaygrounds/rig.git",
+  "commit": "d4fdfcf6ce8f97d5d9eaaf1e445a80a584a30691",
+  "language": "Rust",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-104",
+   "before": "2026-08-13",
+   "hide_numbers": [
+    2312
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-112__vercel__ai",
+  "repo": "vercel/ai",
+  "url": "https://github.com/vercel/ai.git",
+  "commit": "9218ebe24b78afe44d980d1e7f32ff30f8d6e657",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-112",
+   "before": "2026-07-21",
+   "hide_numbers": [
+    17577
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-114__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "6699eb8324c121991f4d6385aeb603111e54518a",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-114",
+   "before": "2026-10-15",
+   "hide_numbers": [
+    14255
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-115__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "7078ef95a43beefabc155bbe5e7273ea4e17a0ea",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-115",
+   "before": "2026-10-09",
+   "hide_numbers": [
+    13521
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-116__qwenlm__qwen-code",
+  "repo": "QwenLM/qwen-code",
+  "url": "https://github.com/QwenLM/qwen-code.git",
+  "commit": "4c072e88a59083e4a4209ff85dcaa9cb28d983ca",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-116",
+   "before": "2026-09-12",
+   "hide_numbers": [
+    11640
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-117__gentleman-programming__gentle-shell",
+  "repo": "Gentleman-Programming/gentle-shell",
+  "url": "https://github.com/Gentleman-Programming/gentle-shell.git",
+  "commit": "bba64b56a5e69c3b63b6c08014ef74745226b082",
+  "language": "TypeScript",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-117",
+   "before": "2026-10-14",
+   "hide_numbers": [
+    2234
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-118__nousresearch__hermes-agent",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent.git",
+  "commit": "26f0de23cfd04787554f8c220af2cf34e1255378",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-118",
+   "before": "2026-09-02",
+   "hide_numbers": [
+    101074
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-119__nousresearch__hermes-agent",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent.git",
+  "commit": "22210107177b63428ef2a8a3a58d2f0eb6566ed6",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-119",
+   "before": "2026-08-05",
+   "hide_numbers": [
+    79161
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-120__nousresearch__hermes-agent",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent.git",
+  "commit": "96cdf19a0b3f2bae5f5e204012ee698a335bc415",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-120",
+   "before": "2026-08-15",
+   "hide_numbers": [
+    86733
+   ],
+   "through": "verify"
+  }
+ },
+ {
+  "name": "case-121__nousresearch__hermes-agent",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent.git",
+  "commit": "c80ab024a5c4dc65b136666e5cf4e1d7fbd88f48",
+  "language": "Python",
+  "case_source": true,
+  "eval": {
+   "case_id": "CASE-121",
+   "before": "2026-10-16",
+   "hide_numbers": [
+    139876
+   ],
+   "through": "verify"
+  }
+ }
+]

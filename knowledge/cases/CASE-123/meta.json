@@ -1,0 +1,208 @@
+{
+  "case_id": "CASE-123",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/4604",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "b6798f7e3fe63a3a41560daa44b6cd6b4ada95d5",
+  "pre_fix_commit": "619639a87543eb7cc46d2b59e952b11be62f0b80",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/models/openrouter.md",
+      "additions": 73,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+      "additions": 20,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openrouter.py",
+      "additions": 332,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/openrouter.py",
+      "additions": 40,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "tests/models/openrouter/__init__.py",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_all_settings_real_api.yaml",
+      "additions": 654,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_dynamic_only_e2e.yaml",
+      "additions": 95,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_e2e.yaml",
+      "additions": 96,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_gemini_e2e.yaml",
+      "additions": 98,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_gemini_real_api.yaml",
+      "additions": 418,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_gemini_skips_dynamic_e2e.yaml",
+      "additions": 98,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_no_instructions_e2e.yaml",
+      "additions": 83,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_static_dynamic_e2e.yaml",
+      "additions": 101,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_system_prompt_dynamic_e2e.yaml",
+      "additions": 102,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_instructions_system_prompt_e2e.yaml",
+      "additions": 100,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_messages_anthropic_real_api.yaml",
+      "additions": 540,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_messages_e2e.yaml",
+      "additions": 87,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_messages_preserves_cachepoint_e2e.yaml",
+      "additions": 93,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_point_anthropic_e2e.yaml",
+      "additions": 94,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_point_gemini_e2e.yaml",
+      "additions": 92,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_point_image_e2e.yaml",
+      "additions": 91,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_point_multiple_markers_e2e.yaml",
+      "additions": 107,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_point_unsupported_provider_e2e.yaml",
+      "additions": 95,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_streaming_e2e.yaml",
+      "additions": 84,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_tool_definitions_e2e.yaml",
+      "additions": 101,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_cache_tool_definitions_gemini_e2e.yaml",
+      "additions": 98,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/cassettes/test_cache/test_openrouter_limit_cache_points_e2e.yaml",
+      "additions": 138,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/conftest.py",
+      "additions": 27,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/openrouter/test_cache.py",
+      "additions": 1000,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/test_openrouter.py",
+      "additions": 69,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 5437,
+  "title": "Support OpenRouter cache points and provider-specific controls",
+  "mechanism": "Translates CachePoint into preceding-content cache markers and adds instruction, message, and tool-definition caching settings. Handles downstream Anthropic versus Gemini eligibility and TTL differences.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-010",
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

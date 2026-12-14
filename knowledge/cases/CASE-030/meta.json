@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-030",
+  "url": "https://github.com/langchain-ai/langchain/pull/37057",
+  "repo": "langchain-ai/langchain",
+  "kind": "pull",
+  "fix_commit": "7a4594b6820983eb652fdc6b180e7f6974c81f75",
+  "pre_fix_commit": "37be34be828856aed5cb72851bad844b555c67bf",
+  "merged": true,
+  "files": [
+    {
+      "path": "libs/model-profiles/uv.lock",
+      "additions": 7,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "libs/partners/anthropic/langchain_anthropic/chat_models.py",
+      "additions": 136,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "libs/partners/anthropic/langchain_anthropic/middleware/prompt_caching.py",
+      "additions": 7,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "libs/partners/anthropic/tests/unit_tests/middleware/test_prompt_caching.py",
+      "additions": 97,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "libs/partners/anthropic/tests/unit_tests/test_chat_models.py",
+      "additions": 208,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "libs/partners/anthropic/uv.lock",
+      "additions": 7,
+      "deletions": 7,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 642
+}

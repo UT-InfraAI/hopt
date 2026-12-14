@@ -1,0 +1,17 @@
+HOpt
+Copyright 2026 The HOpt Authors (UT-InfraAI)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party references and materials
+
+- Case library metadata (`knowledge/cases/*/meta.json` and `knowledge/cases.md`) references
+  public pull requests and commits from third-party open-source repositories. Upstream diffs
+  are not redistributed in this repository; run `python3 -m hopt.knowledge fetch-diffs` to
+  download them directly from GitHub under each upstream project's original license.
+
+- The RQ2 CacheLint-miss metadata (`knowledge/rq2/cachelint-misses.json`) indexes 24 public
+  GitHub pull requests categorized in:
+    "Silent and Costly: Characterizing and Detecting Prompt-Caching Mis-Integration in LLM Agents"
+    arXiv:2610.34817 (October 2026).
+  The CacheLint dataset (`pr_defects.jsonl`) and upstream PR diffs are not redistributed here.

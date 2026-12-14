@@ -1,0 +1,81 @@
+{
+  "case_id": "CASE-116",
+  "url": "https://github.com/QwenLM/qwen-code/pull/11640",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "ee6003f598e3ff0f0e768250a66796d0c95f309c",
+  "pre_fix_commit": "4c072e88a59083e4a4209ff85dcaa9cb28d983ca",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/core/src/core/llm-chat.test.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/llm-content-generator/llm-content-generator.test.ts",
+      "additions": 41,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/llm-content-generator/llm-content-generator.ts",
+      "additions": 7,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/pipeline.test.ts",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/pipeline.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/dashscope.test.ts",
+      "additions": 169,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/dashscope.ts",
+      "additions": 83,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/types.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/image-payload-references.test.ts",
+      "additions": 39,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/image-payload-references.ts",
+      "additions": 38,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 627,
+  "title": "Place DashScope boundaries before reattached images",
+  "mechanism": "The conversation marker previously landed inside a regenerated trailing image region. Boundary metadata now anchors it on the preceding stable block. Regression tests verify placement; live provider savings were not reproduced.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-010"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

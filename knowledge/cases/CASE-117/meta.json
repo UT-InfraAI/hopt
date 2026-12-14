@@ -1,0 +1,46 @@
+{
+  "case_id": "CASE-117",
+  "url": "https://github.com/Gentleman-Programming/gentle-shell/pull/2234",
+  "repo": "Gentleman-Programming/gentle-shell",
+  "kind": "pull",
+  "fix_commit": "cc476b6392b4ff1bc0180e759d3888562f0e809b",
+  "pre_fix_commit": "bba64b56a5e69c3b63b6c08014ef74745226b082",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/gentle-shell.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "extensions/gentle-todo.ts",
+      "additions": 40,
+      "deletions": 9,
+      "is_test": false
+    },
+    {
+      "path": "lib/shell-todo.ts",
+      "additions": 8,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "tests/gentle-todo.test.ts",
+      "additions": 160,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 330,
+  "title": "Persist Todo state instead of moving a request-local tail",
+  "mechanism": "Persists Todo changes as transcript messages and suppresses duplicate trailing state and reminders. This preserves append-only requests for Anthropic cache boundaries and Codex WebSocket prefix checks.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-003",
+    "RULE-004"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

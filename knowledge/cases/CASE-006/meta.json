@@ -1,0 +1,55 @@
+{
+  "case_id": "CASE-006",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/25434",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "8c6b0c9ecdabd67cb22b34e5c294e3f0aba47bbc",
+  "pre_fix_commit": "07349ce4df74a98678070255f46fcee0f1718ba0",
+  "merged": true,
+  "files": [
+    {
+      "path": "hermes_cli/plugins.py",
+      "additions": 20,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "run_agent.py",
+      "additions": 51,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "scripts/release.py",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "tests/hermes_cli/test_plugins.py",
+      "additions": 89,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/run_agent/test_background_review.py",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/run_agent/test_background_review_cache_parity.py",
+      "additions": 185,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/run_agent/test_background_review_toolset_restriction.py",
+      "additions": 86,
+      "deletions": 10,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 567
+}

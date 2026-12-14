@@ -1,0 +1,64 @@
+{
+  "case_id": "CASE-102",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/1815",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "02548c4e42743d38e422861d954c056c77da4f8d",
+  "pre_fix_commit": "82d1e870d4af146afc6bd61e98302d7e3f34f843",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-core/src/providers/anthropic/completion.rs",
+      "additions": 1470,
+      "deletions": 42,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/anthropic/streaming.rs",
+      "additions": 97,
+      "deletions": 47,
+      "is_test": false
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/manual_prompt_caching_reuses_tool_cache.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/prompt_and_automatic_caching_reuses_tool_cache.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/streaming_prompt_caching_reuses_tool_cache.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/cassette/prompt_caching.rs",
+      "additions": 335,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 2368,
+  "title": "Actually mark the Anthropic tools cache boundary",
+  "mechanism": "Manual caching now marks the final combined tool definition after Rig and additional provider tools are assembled. Streaming and nonstreaming builders share the implementation.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-010",
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

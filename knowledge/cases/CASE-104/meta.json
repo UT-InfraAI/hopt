@@ -1,0 +1,348 @@
+{
+  "case_id": "CASE-104",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/2312",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "4be867de21ec1b02995baa11014878e878350231",
+  "pre_fix_commit": "d4fdfcf6ce8f97d5d9eaaf1e445a80a584a30691",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-core/CHANGELOG.md",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/anthropic/completion.rs",
+      "additions": 350,
+      "deletions": 14,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/anthropic/streaming.rs",
+      "additions": 89,
+      "deletions": 23,
+      "is_test": false
+    },
+    {
+      "path": "tests/cassettes/anthropic/messages_thinking/static_prefix_ttl_coexists_with_extended_thinking.yaml",
+      "additions": 18,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_1h_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_1h_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_1h_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_1h_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_unset_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_unset_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_unset_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_1h_prefix_unset_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_1h_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_1h_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_1h_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_1h_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_5m_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_5m_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_5m_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_5m_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_unset_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_unset_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_unset_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_automatic_prefix_unset_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_1h_prefix_unset_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_1h_prefix_unset_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_1h_prefix_unset_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_1h_prefix_unset_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_1h_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_1h_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_1h_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_1h_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_5m_no_tools_nonstreaming.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_5m_no_tools_streaming.yaml",
+      "additions": 85,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_5m_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_5m_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_unset_no_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_unset_no_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_automatic_prefix_unset_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_1h_no_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_1h_no_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_1h_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_1h_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_5m_no_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_5m_no_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_5m_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_5m_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_unset_no_tools_nonstreaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/matrix_manual_prefix_unset_no_tools_streaming.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/prompt_caching/static_prefix_with_explicit_tool_marker_at_marker_limit.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/anthropic/strict_schema_integrations/static_prefix_ttl_caching_coexists_with_strict_tools.yaml",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/cassette/messages_thinking.rs",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/cassette/prompt_caching.rs",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/cassette/strict_schema_integrations.rs",
+      "additions": 0,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 5473,
+  "title": "Separate static-prefix TTL from conversation-tail TTL",
+  "mechanism": "Allows a one-hour cache boundary on tools and system instructions while retaining a five-minute conversation tail. Validates incompatible TTL ordering and preserves per-TTL usage accounting.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-010",
+    "RULE-011",
+    "RULE-012",
+    "RULE-015"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "CASE-016",
+  "url": "https://github.com/anomalyco/opencode/pull/13559",
+  "repo": "anomalyco/opencode",
+  "kind": "pull",
+  "fix_commit": "179c40749d759e2b56cfa4abc49b587373540851",
+  "pre_fix_commit": "1e25df21a2db1efb60b51fa4e13ae79b6606d5af",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/opencode/src/tool/websearch.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/opencode/src/tool/websearch.txt",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 25
+}

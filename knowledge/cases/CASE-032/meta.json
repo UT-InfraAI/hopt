@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-032",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/10103",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "ff25d3d83ff5d8e0bf5bde433cdc26f4f9959c2f",
+  "pre_fix_commit": "69ea1e57201ed59e7d30fbe4a7590d193acecce0",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/models/openai-codex.md",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/profiles/openai_codex.py",
+      "additions": 7,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/models/cassettes/test_openai_codex/test_codex_ignores_cache_settings.yaml",
+      "additions": 89,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_openai_codex.py",
+      "additions": 19,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/profiles/test_openai_codex.py",
+      "additions": 11,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/profiles/test_resolution_matrix.py",
+      "additions": 2,
+      "deletions": 3,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 239
+}

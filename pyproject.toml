@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hopt"
+version = "0.1.0"
+description = "Find prompt-cache (KV cache) defects in LLM agent harnesses, reproduce them, and measure what fixing them saves."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+authors = [
+  { name = "Eric Park", email = "eric.joonyoul.park@gmail.com" },
+]
+keywords = ["llm", "prompt-caching", "kv-cache", "agents", "benchmarking"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/UT-InfraAI/hopt"
+Repository = "https://github.com/UT-InfraAI/hopt"
+Issues = "https://github.com/UT-InfraAI/hopt/issues"
+
+[tool.setuptools.packages.find]
+include = ["hopt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

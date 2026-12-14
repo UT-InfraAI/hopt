@@ -1,0 +1,55 @@
+{
+  "case_id": "CASE-020",
+  "url": "https://github.com/cline/cline/pull/12928",
+  "repo": "cline/cline",
+  "kind": "pull",
+  "fix_commit": "9b5dcc640528f78d9cac71b566eb52542a83ba45",
+  "pre_fix_commit": "f2ac1ef10a8599c9b13c49fc7ed843036dbca719",
+  "merged": true,
+  "files": [
+    {
+      "path": "sdk/packages/llms/src/providers/ai-sdk.ts",
+      "additions": 20,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "sdk/packages/llms/src/providers/builtins.ts",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "sdk/packages/llms/src/providers/gateway.test.ts",
+      "additions": 35,
+      "deletions": 19,
+      "is_test": true
+    },
+    {
+      "path": "sdk/packages/llms/src/providers/routing/bedrock-cache-point.test.ts",
+      "additions": 132,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "sdk/packages/llms/src/providers/routing/bedrock-cache-point.ts",
+      "additions": 80,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "sdk/packages/llms/src/providers/routing/provider-options.test.ts",
+      "additions": 19,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "sdk/packages/shared/src/llms/gateway.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 443
+}

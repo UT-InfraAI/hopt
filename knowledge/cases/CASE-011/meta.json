@@ -1,0 +1,607 @@
+{
+  "case_id": "CASE-011",
+  "url": "https://github.com/QwenLM/qwen-code/pull/10410",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "70edbf475e322d8b9e2d85fe63ff60a8668b5348",
+  "pre_fix_commit": "dfdbbace1f2f49418c8a9f6e18ae5b335e31966d",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/design/deferred-tool-call-bridge.md",
+      "additions": 98,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/design/deferred-tool-call-bridge.zh-CN.md",
+      "additions": 70,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/design/prompt-cache/global-tool-schema-stable-sort.md",
+      "additions": 6,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "docs/design/toolsearch-preload-threshold.md",
+      "additions": 26,
+      "deletions": 9,
+      "is_test": false
+    },
+    {
+      "path": "docs/developers/sdk-typescript.md",
+      "additions": 21,
+      "deletions": 21,
+      "is_test": false
+    },
+    {
+      "path": "docs/users/configuration/settings.md",
+      "additions": 35,
+      "deletions": 33,
+      "is_test": false
+    },
+    {
+      "path": "docs/users/features/sub-agents.md",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "integration-tests/sdk-typescript/sdk-mcp-server.test.ts",
+      "additions": 53,
+      "deletions": 17,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/acp-integration/session/Session.test.ts",
+      "additions": 280,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/acp-integration/session/Session.ts",
+      "additions": 92,
+      "deletions": 17,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/config/config.test.ts",
+      "additions": 17,
+      "deletions": 11,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/config/config.ts",
+      "additions": 8,
+      "deletions": 15,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/config/settingsSchema.ts",
+      "additions": 7,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/i18n/locales/ca.js",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/i18n/locales/en.js",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/i18n/locales/zh-TW.js",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/i18n/locales/zh.js",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/nonInteractiveCli.test.ts",
+      "additions": 112,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/nonInteractiveCli.ts",
+      "additions": 77,
+      "deletions": 21,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/commands/contextCommand.test.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/commands/contextCommand.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/hooks/use-llm-stream.test.tsx",
+      "additions": 69,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/utils/workflow-keyword.test.ts",
+      "additions": 32,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/utils/workflow-keyword.ts",
+      "additions": 23,
+      "deletions": 14,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/agent-transcript.test.ts",
+      "additions": 31,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/agents/agent-transcript.ts",
+      "additions": 10,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/background-agent-resume.test.ts",
+      "additions": 221,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/agents/background-agent-resume.ts",
+      "additions": 22,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-context.test.ts",
+      "additions": 28,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-context.ts",
+      "additions": 59,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-core.test.ts",
+      "additions": 617,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-core.ts",
+      "additions": 220,
+      "deletions": 153,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-events.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/subagent-plan-tool-policy.ts",
+      "additions": 178,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/config/config.test.ts",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/config/config.ts",
+      "additions": 16,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/config/session-source-tool-activation.test.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.test.ts",
+      "additions": 348,
+      "deletions": 40,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.ts",
+      "additions": 105,
+      "deletions": 23,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/coreToolScheduler.test.ts",
+      "additions": 710,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/coreToolScheduler.ts",
+      "additions": 189,
+      "deletions": 12,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/environmentContext.test.ts",
+      "additions": 59,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/environmentContext.ts",
+      "additions": 24,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/prompts.test.ts",
+      "additions": 10,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/goals/goal-tool-result-provenance.test.ts",
+      "additions": 63,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/goals/goal-tool-result-provenance.ts",
+      "additions": 19,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "additions": 10,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/memory/manager.test.ts",
+      "additions": 64,
+      "deletions": 7,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/manager.ts",
+      "additions": 38,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/permissions/autoMode.test.ts",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/permissions/classifier-transcript.test.ts",
+      "additions": 249,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/permissions/classifier-transcript.ts",
+      "additions": 48,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/permissions/permission-manager.ts",
+      "additions": 13,
+      "deletions": 12,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/permissions/rule-parser.ts",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/compactionInputSlimming.test.ts",
+      "additions": 46,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/compactionInputSlimming.ts",
+      "additions": 24,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/loopDetectionService.test.ts",
+      "additions": 100,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/loopDetectionService.ts",
+      "additions": 47,
+      "deletions": 14,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/microcompaction/microcompact.test.ts",
+      "additions": 181,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/microcompaction/microcompact.ts",
+      "additions": 172,
+      "deletions": 37,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/postCompactAttachments.test.ts",
+      "additions": 76,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/postCompactAttachments.ts",
+      "additions": 31,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/skills/bundled/review/SKILL.md",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/skills/index.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/skills/types.ts",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/skills/workflow-authoring-skill.test.ts",
+      "additions": 26,
+      "deletions": 3,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/skills/workflow-authoring-skill.ts",
+      "additions": 25,
+      "deletions": 20,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/subagents/builtin-agents.test.ts",
+      "additions": 2,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/subagents/builtin-agents.ts",
+      "additions": 3,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/agent/agent-override.test.ts",
+      "additions": 16,
+      "deletions": 8,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/agent/agent.test.ts",
+      "additions": 341,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/agent/agent.ts",
+      "additions": 102,
+      "deletions": 20,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/agent/fork-subagent.test.ts",
+      "additions": 29,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/agent/fork-subagent.ts",
+      "additions": 11,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/askUserQuestion.test.ts",
+      "additions": 4,
+      "deletions": 3,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/enterPlanMode.ts",
+      "additions": 6,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/lsp.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/mcp-tool.ts",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/read-file.test.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/read-mcp-resource.test.ts",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/syntheticOutput.test.ts",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/syntheticOutput.ts",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-call.test.ts",
+      "additions": 569,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/tool-call.ts",
+      "additions": 340,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-names.ts",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-registry.test.ts",
+      "additions": 5,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/tool-registry.ts",
+      "additions": 28,
+      "deletions": 35,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tool-search.test.ts",
+      "additions": 210,
+      "deletions": 175,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/tool-search.ts",
+      "additions": 111,
+      "deletions": 124,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/tools.ts",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/workflow/workflow-description.test.ts",
+      "additions": 15,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/workflow/workflow.ts",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/utils/fileUtils.test.ts",
+      "additions": 9,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/utils/fileUtils.ts",
+      "additions": 12,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "packages/sdk-typescript/README.md",
+      "additions": 21,
+      "deletions": 21,
+      "is_test": false
+    },
+    {
+      "path": "packages/sdk-typescript/src/types/types.ts",
+      "additions": 51,
+      "deletions": 20,
+      "is_test": false
+    },
+    {
+      "path": "packages/vscode-ide-companion/schemas/settings.schema.json",
+      "additions": 6,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "packages/web-shell/client/components/messages/toolFormatting.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/web-shell/client/i18n.tsx",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 11830
+}

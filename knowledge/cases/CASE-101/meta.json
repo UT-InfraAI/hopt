@@ -1,0 +1,189 @@
+{
+  "case_id": "CASE-101",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/1913",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "547ca895003969dccc48aa56a92b00b79c648f86",
+  "pre_fix_commit": "13fe2593ec6c49020740e74aab56fa1286c5f2e6",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-core/src/completion/request.rs",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/tool/mod.rs",
+      "additions": 147,
+      "deletions": 18,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/tool/server.rs",
+      "additions": 90,
+      "deletions": 12,
+      "is_test": false
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/nonstreaming_multi_turn_executes_tools_and_reports_usage.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/parallel_tool_calls_land_in_one_tool_result_message.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/streaming_multi_turn_executes_tools_via_builtin_driver.yaml",
+      "additions": 62,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/string_output_verbatim_struct_output_json.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/tool_concurrency_one_preserves_parallel_call_contract.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/agent_tools/zero_arg_tool_call_round_trips.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/dynamic_tools/dynamic_only_agent_retrieves_tool_per_prompt.yaml",
+      "additions": 94,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/dynamic_tools/dynamic_tool_retrieved_and_merged_with_static.yaml",
+      "additions": 94,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/dynamic_tools/sample_caps_retrieved_definitions.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_definitions/duplicate_tool_name_uses_last_registration.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_definitions/rich_json_schema_survives_gemini_conversion.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_definitions/rig_tool_macro_schema_round_trips.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_hooks/hooks_observe_every_tool_call_and_result.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_hooks/on_tool_call_skip_returns_reason_without_executing.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_hooks/on_tool_call_terminate_cancels_run.yaml",
+      "additions": 18,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_server/add_tool_between_turns_appears_in_next_request.yaml",
+      "additions": 75,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_server/remove_tool_between_turns_drops_definition.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/tool_server/shared_tool_server_handle_updates_all_agents.yaml",
+      "additions": 75,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/agent_tools_e2e.rs",
+      "additions": 351,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/dynamic_tools.rs",
+      "additions": 174,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/tool_definitions.rs",
+      "additions": 290,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/tool_hooks.rs",
+      "additions": 182,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/tool_server.rs",
+      "additions": 175,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/mod.rs",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/tools_support.rs",
+      "additions": 557,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 3218,
+  "title": "Make tool declarations deterministic across processes",
+  "mechanism": "HashMap iteration randomized provider tool order and defeated prompt caching. ToolSet now retains registration order across definitions, documents, and schemas, with duplicate-safe replacement.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-002"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

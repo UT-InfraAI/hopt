@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE-005",
+  "url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching",
+  "repo": null,
+  "kind": null,
+  "fix_commit": null,
+  "pre_fix_commit": null,
+  "merged": null,
+  "files": [],
+  "has_test": false,
+  "diff_lines": 0
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-001",
+  "url": "https://github.com/zylon-ai/private-gpt/pull/2271",
+  "repo": "zylon-ai/private-gpt",
+  "kind": "pull",
+  "fix_commit": "a64f1c9cf088af5d5047126c9099ea4d674cc70c",
+  "pre_fix_commit": "4c0c500bbd34a06feedb52e1d267d9b7b918554b",
+  "merged": true,
+  "files": [
+    {
+      "path": "private_gpt/components/prompts/prompt_builder.py",
+      "additions": 6,
+      "deletions": 1,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 18
+}

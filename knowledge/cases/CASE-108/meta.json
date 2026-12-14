@@ -1,0 +1,316 @@
+{
+  "case_id": "CASE-108",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/1893",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "dce54331bb7031d885e6f0843915b7cd0b86b9d3",
+  "pre_fix_commit": "7661b6b320b0e593dcbc3a8e9ab3677dddb5323a",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-core/src/completion/request.rs",
+      "additions": 207,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/anthropic/completion.rs",
+      "additions": 18,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/anthropic/streaming.rs",
+      "additions": 169,
+      "deletions": 89,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/azure.rs",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/cohere/completion.rs",
+      "additions": 22,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/deepseek.rs",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/galadriel.rs",
+      "additions": 3,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/completion.rs",
+      "additions": 23,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/interactions_api/mod.rs",
+      "additions": 231,
+      "deletions": 108,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/interactions_api/streaming.rs",
+      "additions": 28,
+      "deletions": 22,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/groq.rs",
+      "additions": 3,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/huggingface/completion.rs",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/hyperbolic.rs",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/llamafile.rs",
+      "additions": 21,
+      "deletions": 40,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/mira.rs",
+      "additions": 17,
+      "deletions": 31,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/mistral/completion.rs",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/moonshot.rs",
+      "additions": 3,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/ollama.rs",
+      "additions": 3,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/openai/completion/mod.rs",
+      "additions": 114,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/openai/responses_api/mod.rs",
+      "additions": 166,
+      "deletions": 74,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/openrouter/completion.rs",
+      "additions": 37,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/perplexity.rs",
+      "additions": 2,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/together/completion.rs",
+      "additions": 2,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/xai/completion.rs",
+      "additions": 53,
+      "deletions": 11,
+      "is_test": false
+    },
+    {
+      "path": "examples/gemini_deep_research.rs",
+      "additions": 29,
+      "deletions": 16,
+      "is_test": false
+    },
+    {
+      "path": "tests/cassettes/deepseek/document_ordering/chat_completions_keeps_documents_after_system_before_history.yaml",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/document_ordering/generate_content_keeps_documents_after_system_before_history.yaml",
+      "additions": 18,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/document_ordering/interactions_keeps_documents_after_system_before_history.yaml",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/basic_interaction_returns_id.yaml",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/followup_with_previous_interaction_id.yaml",
+      "additions": 4,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/google_search_tool_interaction.yaml",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/streaming_final_metadata_exposes_model_version.yaml",
+      "additions": 17,
+      "deletions": 17,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/streaming_interaction.yaml",
+      "additions": 19,
+      "deletions": 19,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/interactions_api/tool_result_roundtrip.yaml",
+      "additions": 4,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/mistralrs/responses_api/responses_api_multi_turn_replays_history.yaml",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/openai/document_ordering/chat_completions_keeps_documents_after_system_before_history.yaml",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/openai/document_ordering/responses_keeps_documents_after_system_before_history.yaml",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/openrouter/document_ordering/chat_completions_keeps_documents_after_system_before_history.yaml",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/xai/context/context_smoke.yaml",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/xai/loaders/loaders_smoke.yaml",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/anthropic/cassette/opus_4_8.rs",
+      "additions": 51,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/deepseek/document_ordering.rs",
+      "additions": 118,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/deepseek/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/document_ordering.rs",
+      "additions": 187,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/openai/cassette/document_ordering.rs",
+      "additions": 171,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/openai/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/openrouter/cassette/document_ordering.rs",
+      "additions": 117,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/openrouter/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 3975,
+  "title": "Keep document injection out of durable history",
+  "mechanism": "Request construction stops mutating chat history with documents. Provider projections place document context after leading system messages and before replayed conversation turns. This structurally stabilizes unchanged context placement; the PR does not establish live cache savings.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-003",
+    "RULE-009"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

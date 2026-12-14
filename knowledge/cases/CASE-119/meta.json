@@ -1,0 +1,82 @@
+{
+  "case_id": "CASE-119",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/79161",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "34c3f06f9116329f4bd60d2be70f12df3e57eb39",
+  "pre_fix_commit": "22210107177b63428ef2a8a3a58d2f0eb6566ed6",
+  "merged": true,
+  "files": [
+    {
+      "path": "agent/auxiliary_client.py",
+      "additions": 12,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "agent/transports/chat_completions.py",
+      "additions": 14,
+      "deletions": 5,
+      "is_test": false
+    },
+    {
+      "path": "agent/transports/codex.py",
+      "additions": 73,
+      "deletions": 34,
+      "is_test": false
+    },
+    {
+      "path": "agent/turn_context.py",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "plugins/model-providers/nous/__init__.py",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "plugins/model-providers/openrouter/__init__.py",
+      "additions": 3,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "tests/agent/test_auxiliary_client.py",
+      "additions": 63,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/transports/test_chat_completions.py",
+      "additions": 23,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "tests/agent/transports/test_codex_transport.py",
+      "additions": 71,
+      "deletions": 11,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/test_provider_profiles.py",
+      "additions": 32,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 612,
+  "title": "Scope cache routing by session and align Codex headers",
+  "mechanism": "Adds session scope to formerly content-only keys, normalizes cron timestamps, and propagates scope through chat and auxiliary adapters. Keeps physical session identity separate from the final cache-affinity key and honors explicit xAI overrides.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-013"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

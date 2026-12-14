@@ -1,0 +1,55 @@
+{
+  "case_id": "CASE-035",
+  "url": "https://github.com/vercel/ai/pull/23635",
+  "repo": "vercel/ai",
+  "kind": "pull",
+  "fix_commit": "0257b47857e2f24807d5b2cab0b56bbdab28809f",
+  "pre_fix_commit": "b089ce848a41a81be167cce4b1bb8a00e2fffab0",
+  "merged": true,
+  "files": [
+    {
+      "path": ".changeset/openai-12h-prompt-cache-ttl.md",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "content/providers/01-ai-sdk-providers/03-openai.mdx",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/openai/src/responses/convert-openai-responses-usage.ts",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/openai/src/responses/convert-to-openai-responses-input.ts",
+      "additions": 5,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "packages/openai/src/responses/openai-responses-api.ts",
+      "additions": 27,
+      "deletions": 13,
+      "is_test": false
+    },
+    {
+      "path": "packages/openai/src/responses/openai-responses-language-model-options.ts",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/openai/src/responses/openai-responses-language-model.test.ts",
+      "additions": 188,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 473
+}

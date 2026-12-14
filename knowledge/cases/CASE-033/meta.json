@@ -1,0 +1,67 @@
+{
+  "case_id": "CASE-033",
+  "url": "https://github.com/vercel/ai/pull/9330",
+  "repo": "vercel/ai",
+  "kind": "pull",
+  "fix_commit": "ca0728506b2a8b0e4e09bedd2b682b7deb09d242",
+  "pre_fix_commit": "427e002a999c1d02f826119cdf4e0b5e63bd0a81",
+  "merged": true,
+  "files": [
+    {
+      "path": ".changeset/friendly-otters-sin.md",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/amazon-bedrock/src/bedrock-chat-language-model.test.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/anthropic/src/anthropic-messages-api.ts",
+      "additions": 40,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/anthropic/src/anthropic-messages-language-model.ts",
+      "additions": 11,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/anthropic/src/anthropic-prepare-tools.test.ts",
+      "additions": 86,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/anthropic/src/anthropic-prepare-tools.ts",
+      "additions": 22,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/anthropic/src/convert-to-anthropic-messages-prompt.test.ts",
+      "additions": 179,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/anthropic/src/convert-to-anthropic-messages-prompt.ts",
+      "additions": 46,
+      "deletions": 14,
+      "is_test": false
+    },
+    {
+      "path": "packages/anthropic/src/get-cache-control.ts",
+      "additions": 53,
+      "deletions": 2,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 951
+}

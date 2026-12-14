@@ -1,0 +1,275 @@
+{
+  "case_id": "CASE-107",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/2628",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "3456884313ffabc203f4bd667e8aae235f6d0363",
+  "pre_fix_commit": "49ad3619190c893c8f5143bd8375c8d9bf0c7858",
+  "merged": true,
+  "files": [
+    {
+      "path": "crates/rig-cassette/Cargo.toml",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/agent_loop_large_results.clock.json",
+      "additions": 77,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/agent_loop_large_results.yaml",
+      "additions": 1234,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/lifecycle.clock.json",
+      "additions": 161,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/lifecycle.yaml",
+      "additions": 1924,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/subagents_shared_prefix.clock.json",
+      "additions": 423,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/subagents_shared_prefix.yaml",
+      "additions": 4179,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_auto.clock.json",
+      "additions": 429,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_auto.yaml",
+      "additions": 4293,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_compaction.clock.json",
+      "additions": 433,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_compaction.yaml",
+      "additions": 4369,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_current_turn.clock.json",
+      "additions": 427,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_current_turn.yaml",
+      "additions": 4255,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_resume.clock.json",
+      "additions": 434,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_resume.yaml",
+      "additions": 4331,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_streamed.clock.json",
+      "additions": 427,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_100_streamed.yaml",
+      "additions": 4655,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/cassettes/gemini/auto_caching/support_chat_30_baseline.yaml",
+      "additions": 1139,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/effects/world/gemini_code_execution_blocking_agent_prompt_answers_after_code_execution.effects.json",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/effects/world/gemini_code_execution_blocking_code_execution_replayed_in_chat_history.effects.json",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/effects/world/gemini_code_execution_blocking_code_execution_replayed_in_chat_history.programs.json",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/effects/world/gemini_code_execution_streaming_agent_prompt_answers_after_code_execution.effects.json",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/fixtures/effects/world/gemini_code_execution_two_terminal_stream_agent_prompt_keeps_the_answer.effects.json",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/src/http/clock.rs",
+      "additions": 168,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/src/http/mod.rs",
+      "additions": 21,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-cassette/tests/cassette_cache_prefix.rs",
+      "additions": 30,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/cassette_history_survival.rs",
+      "additions": 55,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/common/cassette_safety.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/providers/gemini/cassette/auto_caching.rs",
+      "additions": 1519,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/providers/gemini/cassette/support_preamble.md",
+      "additions": 130,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/providers/gemini/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-cassette/tests/providers/gemini/support.rs",
+      "additions": 33,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "crates/rig-core/Cargo.toml",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/client/gemini_caching.rs",
+      "additions": 443,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/client/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/caching.rs",
+      "additions": 943,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/completion.rs",
+      "additions": 83,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/completion/tests.rs",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/mod.rs",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/streaming/tests.rs",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "test-support/rig-test-support/src/cache_prefix.rs",
+      "additions": 95,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/README.md",
+      "additions": 31,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 37287,
+  "title": "Automatically reuse Gemini explicit prefixes in agent runs",
+  "mechanism": "A content-addressed CacheBook selects the longest live prefix, removes cached fields from outgoing requests, shares compatible prefixes across conversations, and manages rolling creation, expiry, deletion, resume, and bounded inline fallback.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-012",
+    "RULE-015"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

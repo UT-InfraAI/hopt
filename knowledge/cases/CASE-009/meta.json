@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-009",
+  "url": "https://github.com/QwenLM/qwen-code/pull/6225",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "1a227f07c4eac71f5d5e82c88dfb3c0770705eb3",
+  "pre_fix_commit": "18e2eed19e8edd0b6d40e7c1ec1624248ed09a57",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/core/src/followup/speculation.test.ts",
+      "additions": 64,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/followup/speculation.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/followup/suggestionGenerator.test.ts",
+      "additions": 57,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/followup/suggestionGenerator.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/utils/forkedAgent.cache.test.ts",
+      "additions": 334,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/utils/forkedAgent.ts",
+      "additions": 55,
+      "deletions": 12,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 674
+}

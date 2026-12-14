@@ -1,0 +1,115 @@
+{
+  "case_id": "CASE-010",
+  "url": "https://github.com/QwenLM/qwen-code/pull/4896",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "9b4ba60e7ca2ccc58b77e19f500694d8102bcc82",
+  "pre_fix_commit": "161c6ec8476a3cd1b6bfeca423826d4b8486d1c0",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/cli/src/nonInteractiveCliCommands.ts",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/hooks/slashCommandProcessor.ts",
+      "additions": 4,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/background-agent-resume.test.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/agents/background-agent-resume.ts",
+      "additions": 25,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-core.ts",
+      "additions": 23,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-headless.test.ts",
+      "additions": 9,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/config/config.ts",
+      "additions": 31,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/client.test.ts",
+      "additions": 406,
+      "deletions": 11,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.ts",
+      "additions": 146,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/coreToolScheduler.test.ts",
+      "additions": 147,
+      "deletions": 6,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/coreToolScheduler.ts",
+      "additions": 66,
+      "deletions": 27,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/skills/skill-manager.ts",
+      "additions": 9,
+      "deletions": 10,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/skill-utils.ts",
+      "additions": 177,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/tools/skill.test.ts",
+      "additions": 108,
+      "deletions": 66,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/tools/skill.ts",
+      "additions": 78,
+      "deletions": 179,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/utils/environmentContext.test.ts",
+      "additions": 173,
+      "deletions": 7,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/utils/environmentContext.ts",
+      "additions": 162,
+      "deletions": 2,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 2651
+}

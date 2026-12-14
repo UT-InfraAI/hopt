@@ -1,0 +1,76 @@
+{
+  "case_id": "CASE-106",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/2379",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "80cdde1366ec2bb2a4e2d813fd1d0983382da278",
+  "pre_fix_commit": "65b4508389c89985295dcd154c41323ebff4774b",
+  "merged": true,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "additions": 3,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/cached_content.rs",
+      "additions": 711,
+      "deletions": 47,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/completion.rs",
+      "additions": 671,
+      "deletions": 26,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/tests/gemini_cached_content_listing_warnings.rs",
+      "additions": 169,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_agent_active_tools_suppressed.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_cached_code_execution.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/cached_content_matrix.rs",
+      "additions": 360,
+      "deletions": 114,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/prompt_caching.rs",
+      "additions": 118,
+      "deletions": 116,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/support.rs",
+      "additions": 410,
+      "deletions": 21,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 3282,
+  "title": "Repair Gemini explicit-cache recovery and validation",
+  "mechanism": "Normalizes expired-cache detection across custom transports so documented recreation paths work. Also closes additional_params aliases that bypassed cache-versus-inline configuration checks.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-012"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

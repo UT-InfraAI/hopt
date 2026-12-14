@@ -1,0 +1,45 @@
+{
+  "case_id": "CASE-118",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/101074",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "2adb1a4ea6e01279f2e4effbca4573fe893fdf19",
+  "pre_fix_commit": "26f0de23cfd04787554f8c220af2cf34e1255378",
+  "merged": true,
+  "files": [
+    {
+      "path": "agent/turn_finalizer.py",
+      "additions": 11,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "run_agent.py",
+      "additions": 7,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "tests/agent/test_refine_snapshot_isolation.py",
+      "additions": 101,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/run_agent/test_background_review.py",
+      "additions": 21,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 186,
+  "title": "Prevent review forks from rewriting parent history",
+  "mechanism": "Replaces shallow review snapshots with structural transcript clones. Fork-side argument sanitization and message repair can no longer mutate nested objects in the parent transcript and change previously cached bytes.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-003"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

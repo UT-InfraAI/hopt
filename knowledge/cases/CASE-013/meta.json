@@ -1,0 +1,85 @@
+{
+  "case_id": "CASE-013",
+  "url": "https://github.com/QwenLM/qwen-code/pull/8339",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "258476493054178f875c0839067f4c7f8184d2ca",
+  "pre_fix_commit": "c0f5bed530c5fbe7e3165c0f71eab3bca8e8496d",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/design/chat-compression-cache-sharing.md",
+      "additions": 42,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/anthropicContentGenerator/anthropicContentGenerator.test.ts",
+      "additions": 41,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/anthropicContentGenerator/anthropicContentGenerator.ts",
+      "additions": 12,
+      "deletions": 6,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/baseLlmClient.test.ts",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/baseLlmClient.ts",
+      "additions": 11,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/geminiChat.test.ts",
+      "additions": 12,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/geminiChat.ts",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/prefix-caching.ts",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/chatCompressionService.test.ts",
+      "additions": 481,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/chatCompressionService.ts",
+      "additions": 182,
+      "deletions": 48,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/telemetry/loggers.test.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/telemetry/types.ts",
+      "additions": 8,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 1295
+}

@@ -1,0 +1,238 @@
+{
+  "case_id": "CASE-115",
+  "url": "https://github.com/QwenLM/qwen-code/pull/13521",
+  "repo": "QwenLM/qwen-code",
+  "kind": "pull",
+  "fix_commit": "a044cc0971094aec3914442b14082fae4edd13a6",
+  "pre_fix_commit": "7078ef95a43beefabc155bbe5e7273ea4e17a0ea",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/design/managed-memory-cache-prefix.md",
+      "additions": 43,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "docs/design/managed-memory-cache-prefix.zh-CN.md",
+      "additions": 43,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/acp-integration/session/Session.test.ts",
+      "additions": 4,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/external-agents/acp-subagent-executor.test.ts",
+      "additions": 33,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/external-agents/acp-subagent-executor.ts",
+      "additions": 8,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/external-agents/codex-subagent-executor.test.ts",
+      "additions": 27,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/external-agents/codex-subagent-executor.ts",
+      "additions": 9,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/commands/contextCommand.test.ts",
+      "additions": 31,
+      "deletions": 15,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/commands/contextCommand.ts",
+      "additions": 6,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/commands/summaryCommand.test.ts",
+      "additions": 18,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/commands/summaryCommand.ts",
+      "additions": 18,
+      "deletions": 11,
+      "is_test": false
+    },
+    {
+      "path": "packages/cli/src/ui/hooks/useShowMemoryCommand.test.ts",
+      "additions": 19,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/cli/src/ui/hooks/useShowMemoryCommand.ts",
+      "additions": 5,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-core.ts",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/agents/runtime/agent-headless.test.ts",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/config/config.test.ts",
+      "additions": 97,
+      "deletions": 4,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/config/config.ts",
+      "additions": 59,
+      "deletions": 39,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/anthropicContentGenerator/converter.test.ts",
+      "additions": 41,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/anthropicContentGenerator/converter.ts",
+      "additions": 14,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/client.test.ts",
+      "additions": 35,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/client.ts",
+      "additions": 6,
+      "deletions": 4,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/llm-chat.test.ts",
+      "additions": 30,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/llm-chat.ts",
+      "additions": 5,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/loggingContentGenerator/context-usage-snapshot.test.ts",
+      "additions": 45,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/core/loggingContentGenerator/context-usage-snapshot.ts",
+      "additions": 13,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/core/openaiContentGenerator/provider/dashscope.test.ts",
+      "additions": 26,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/manager.test.ts",
+      "additions": 0,
+      "deletions": 29,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/manager.ts",
+      "additions": 2,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/memory/prompt.test.ts",
+      "additions": 41,
+      "deletions": 263,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/prompt.ts",
+      "additions": 42,
+      "deletions": 188,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/memory/remember.test.ts",
+      "additions": 63,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/remember.ts",
+      "additions": 2,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/memory/request-context.test.ts",
+      "additions": 82,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/memory/request-context.ts",
+      "additions": 30,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/core/src/services/image-payload-references.test.ts",
+      "additions": 17,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/core/src/services/image-payload-references.ts",
+      "additions": 13,
+      "deletions": 10,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 2308,
+  "title": "Keep changing memory catalogs behind cache boundaries",
+  "mechanism": "Retains memory policy in system instructions while moving the changing legacy catalog to request tails, including helper paths. Cache markers remain before the catalog. The catalog is request-local, so this protects the earlier prefix without implementing exact durable replay of that tail.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-001",
+    "RULE-010"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

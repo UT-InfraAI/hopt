@@ -1,0 +1,58 @@
+{
+  "case_id": "CASE-111",
+  "url": "https://github.com/farion1231/cc-switch/pull/2218",
+  "repo": "farion1231/cc-switch",
+  "kind": "pull",
+  "fix_commit": "444c123ad0589b4fe5510422e1d13737b8078954",
+  "pre_fix_commit": "3ad7d0b1cc9ca46163bbcf85d0b0316027a40421",
+  "merged": true,
+  "files": [
+    {
+      "path": "src-tauri/src/lib.rs",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src-tauri/src/provider.rs",
+      "additions": 2,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src-tauri/src/proxy/forwarder.rs",
+      "additions": 65,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src-tauri/src/proxy/handler_context.rs",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src-tauri/src/proxy/handlers.rs",
+      "additions": 162,
+      "deletions": 18,
+      "is_test": false
+    },
+    {
+      "path": "src-tauri/src/proxy/providers/claude.rs",
+      "additions": 122,
+      "deletions": 14,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 589,
+  "title": "Stabilize Claude-to-Codex OAuth cache routing",
+  "mechanism": "Uses a real client session identity for prompt_cache_key, preserves explicit overrides, and avoids generated per-request UUID churn. Adds corresponding Codex session headers in the provider adapter.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-013"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

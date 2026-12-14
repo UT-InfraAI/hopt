@@ -1,0 +1,27 @@
+{
+  "case_id": "CASE-124",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/3678",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "eaedf8ae8738a402c57c7f2c9c6aee8809e0de8c",
+  "pre_fix_commit": "50b53a70f01eaf5aab517a7ab6cb61126a118b78",
+  "merged": true,
+  "files": [
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+      "additions": 16,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 41,
+  "title": "Expose OpenAI cache routing and retention settings",
+  "mechanism": "Adds typed prompt-cache key and retention settings and passes them through OpenAI request construction. Review expanded the implementation from Responses to Chat Completions as well.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

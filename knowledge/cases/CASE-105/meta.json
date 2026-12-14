@@ -1,0 +1,269 @@
+{
+  "case_id": "CASE-105",
+  "url": "https://github.com/0xPlaygrounds/rig/pull/2375",
+  "repo": "0xPlaygrounds/rig",
+  "kind": "pull",
+  "fix_commit": "65b4508389c89985295dcd154c41323ebff4774b",
+  "pre_fix_commit": "841d275946d2206e97489bd96b55e6803e258ef1",
+  "merged": true,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "additions": 6,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/client/mod.rs",
+      "additions": 24,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/cached_content.rs",
+      "additions": 818,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/client.rs",
+      "additions": 14,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/completion.rs",
+      "additions": 469,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/image_generation.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/interactions_api/mod.rs",
+      "additions": 117,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/mod.rs",
+      "additions": 4,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/streaming.rs",
+      "additions": 4,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-core/src/providers/gemini/transcription.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "crates/rig-vertexai/src/types/completion_response.rs",
+      "additions": 52,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/README.md",
+      "additions": 36,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/both_notools_nocfg_noname_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/contents_notools_nocfg_noname_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_below_minimum.yaml",
+      "additions": 18,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_default_expiry_is_one_hour.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_double_delete.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_expiry_in_the_past.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_list_pagination.yaml",
+      "additions": 180,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/edge_update_expiry_absolute.yaml",
+      "additions": 58,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_notools_nocfg_named_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_notools_nocfg_noname_abs.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_notools_nocfg_noname_default.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_notools_nocfg_noname_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_onetool_nocfg_noname_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/sys_threetools_autocfg_noname_ttl.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/cached_content_matrix/use_streaming.yaml",
+      "additions": 58,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/below_minimum_does_not_cache.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/changed_system_instruction_miss.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/explicit_cache_across_conversations.yaml",
+      "additions": 75,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/explicit_cache_expired.yaml",
+      "additions": 56,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/explicit_cache_hit_ratio.yaml",
+      "additions": 94,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/explicit_cache_lifecycle.yaml",
+      "additions": 98,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/cassettes/gemini/prompt_caching/temperature_change_still_hits.yaml",
+      "additions": 37,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/common/cache_conformance.rs",
+      "additions": 49,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "tests/common/cache_prefix.rs",
+      "additions": 7,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/common/cassettes.rs",
+      "additions": 202,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/cached_content_matrix.rs",
+      "additions": 779,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/interactions_api.rs",
+      "additions": 49,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/cassette/prompt_caching.rs",
+      "additions": 505,
+      "deletions": 2,
+      "is_test": true
+    },
+    {
+      "path": "tests/providers/gemini/mod.rs",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 4805,
+  "title": "Implement Gemini explicit context caching",
+  "mechanism": "Adds cachedContents lifecycle operations and typed cachedContent request references. Rejects conflicting inline system/tools configuration and repairs dropped cache-usage counters.",
+  "language": "Rust",
+  "rule_ids": [
+    "RULE-011",
+    "RULE-012",
+    "RULE-015"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

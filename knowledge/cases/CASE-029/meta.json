@@ -1,0 +1,25 @@
+{
+  "case_id": "CASE-029",
+  "url": "https://github.com/langchain-ai/langchain/pull/35969",
+  "repo": "langchain-ai/langchain",
+  "kind": "pull",
+  "fix_commit": "043ef0721ad9ea58a3e8d9f65df2e3e6c880434f",
+  "pre_fix_commit": "55711b010ba7700e9073511a1575a4fceea2251e",
+  "merged": true,
+  "files": [
+    {
+      "path": "libs/partners/anthropic/langchain_anthropic/middleware/prompt_caching.py",
+      "additions": 121,
+      "deletions": 13,
+      "is_test": false
+    },
+    {
+      "path": "libs/partners/anthropic/tests/unit_tests/middleware/test_prompt_caching.py",
+      "additions": 239,
+      "deletions": 1,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 436
+}

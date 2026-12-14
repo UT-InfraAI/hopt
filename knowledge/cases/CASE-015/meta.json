@@ -1,0 +1,20 @@
+{
+  "case_id": "CASE-015",
+  "url": "https://github.com/anomalyco/opencode/pull/5550",
+  "repo": "anomalyco/opencode",
+  "kind": "pull",
+  "fix_commit": "e2f14cab65262a4a6cb4e91f2432c84dbe4bbd87",
+  "pre_fix_commit": "f492122d590030d20ae8445596f77ebfc00eb9ec",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/opencode/src/session/llm.ts",
+      "additions": 7,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 23,
+  "commit_note": "merge commit 183ea671bebf9e5d6311cc87f146a5a614be875a unreachable; using PR head and base"
+}

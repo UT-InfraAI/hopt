@@ -1,0 +1,841 @@
+{
+  "schema_version": "2.0",
+  "research_date": "2026-11-05",
+  "case_catalog": "cases/",
+  "report": "cases.md",
+  "rule_count": 16,
+  "case_count": 59,
+  "evidence_note": "Each rule proposes a change to test. Source measurements were not rerun. Each case ID maps to cases/<CASE-ID>/meta.json. The survey in cases.md covers the original 35 cases.",
+  "rules": [
+    {
+      "id": "RULE-001",
+      "name": "Remove unnecessary volatility from early prompt material",
+      "detection_mode": "Static dataflow plus paired request traces",
+      "signals": "Clock, UUID, request ID, cwd, or external-state values flow into system text or tool descriptions before a large stable body.",
+      "preconditions": "Establish which values are factual context, which are instructions, and what precision/freshness each task requires. Other cache compatibility gates must hold.",
+      "transformation": "Coarsen only unnecessary precision; replace environment-specific tool prose with stable wording; place fresh descriptive observations at an appropriate later position without changing the required authority.",
+      "mechanism": "Moves the first meaningful difference later or reduces how often it occurs.",
+      "expected_effect": "Potentially less newly processed input and lower prefill time; context size usually similar. No benefit if a still-earlier field changes.",
+      "constraints": "Preserve current facts, timezone, routing metadata and external authorization. A user-role XML label does not retain system authority.",
+      "minimal_validation": "Render equal substantive requests with changed clock/ID/workdir; locate the first difference; run freshness-sensitive tasks and a live warm/cold pair.",
+      "counterexamples": "Intraday deadlines, rapidly changing policies, tenant-specific system restrictions, or different input before the edited field.",
+      "automation": "Automatic detection; automatic patch only for an explicitly redundant value with a known contract; otherwise review.",
+      "supporting_case_ids": [
+        "CASE-001",
+        "CASE-007",
+        "CASE-014",
+        "CASE-016",
+        "CASE-017",
+        "CASE-005",
+        "CASE-114",
+        "CASE-115"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-001",
+          "primary_url": "https://github.com/zylon-ai/private-gpt/pull/2271"
+        },
+        {
+          "case_id": "CASE-007",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/1201"
+        },
+        {
+          "case_id": "CASE-014",
+          "primary_url": "https://github.com/openclaw/openclaw/pull/20597"
+        },
+        {
+          "case_id": "CASE-016",
+          "primary_url": "https://github.com/anomalyco/opencode/pull/13559"
+        },
+        {
+          "case_id": "CASE-017",
+          "primary_url": "https://github.com/anomalyco/opencode/pull/19487"
+        },
+        {
+          "case_id": "CASE-005",
+          "primary_url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching"
+        },
+        {
+          "case_id": "CASE-114",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/14255"
+        },
+        {
+          "case_id": "CASE-115",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/13521"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-005": "Bundled production engineering report; per-component effect not isolated"
+      }
+    },
+    {
+      "id": "RULE-002",
+      "name": "Canonicalize equivalent tool catalogs and stable partitions",
+      "detection_mode": "Both",
+      "signals": "Async registration, set/map iteration, or transient discovery order flows into provider declarations; stable and frequently changing schemas are interleaved.",
+      "preconditions": "Catalog identity is set-like, names are unique, order does not encode execution policy, and a canonical order can be applied consistently across requests.",
+      "transformation": "Sort by a stable identity, preserve schema content, and where useful put stable tools before volatile ones. Keep dynamic availability prose out of a static tool description.",
+      "mechanism": "Equivalent catalogs yield an identical early prefix; a boundary can preserve the stable partition during genuine catalog changes.",
+      "expected_effect": "No schema-size reduction; lower repeated prefill only when previous ordering caused misses. Stable partitioning alone cannot preserve the history after a changed schema.",
+      "constraints": "Preserve permissions, argument validation and dispatch mappings; model tool-choice behavior can be order-sensitive.",
+      "minimal_validation": "Permute registration order while keeping content identical, then separately change a schema. Verify final request equality, correct first divergence, tool selection and actual cached input.",
+      "counterexamples": "Provider internally canonicalizes already, schemas truly change each turn, insufficient prefix length, or order carries meaning.",
+      "automation": "Often patchable automatically after structural checks; require a small tool-selection regression evaluation.",
+      "supporting_case_ids": [
+        "CASE-003",
+        "CASE-010",
+        "CASE-101"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-003",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/2722"
+        },
+        {
+          "case_id": "CASE-010",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/4896"
+        },
+        {
+          "case_id": "CASE-101",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1913"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-010": "Static schema prose / capability updates facet; not catalog sorting"
+      }
+    },
+    {
+      "id": "RULE-003",
+      "name": "Replay committed model-visible history exactly",
+      "detection_mode": "Both; runtime round-trip evidence is decisive",
+      "signals": "Content emitted on turn t is stripped, regenerated, normalized or augmented differently when replayed on turn t+1; serializers mutate shared historical objects.",
+      "preconditions": "The application can distinguish durable inference content from display/export projections and can version their representations.",
+      "transformation": "Persist the exact augmented content once per inbound turn, reuse it for retries/continuations, and derive public views without rewriting the durable transcript.",
+      "mechanism": "Maintains the processed history as a prefix rather than changing it during save/load.",
+      "expected_effect": "Potentially much longer reusable history; context can grow because annotations are retained. Storage and projection complexity increase.",
+      "constraints": "Preserve trust labels, media, call/result pairing, privacy redaction, imports and forks. Trusted markers must not be forgeable by transcript text.",
+      "minimal_validation": "Capture consecutive provider requests before and after restart and compare committed blocks. Test untrusted imports and public exports separately; then measure cost.",
+      "counterexamples": "An earlier message was genuinely wrong and must be corrected; data retention requires deletion; intentional compaction creates a new prefix.",
+      "automation": "Detection can be automated; persistence/projection changes require lifecycle review.",
+      "supporting_case_ids": [
+        "CASE-002",
+        "CASE-007",
+        "CASE-026",
+        "CASE-108",
+        "CASE-109",
+        "CASE-113",
+        "CASE-117",
+        "CASE-118"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-002",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/4891"
+        },
+        {
+          "case_id": "CASE-007",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/1201"
+        },
+        {
+          "case_id": "CASE-026",
+          "primary_url": "https://github.com/vercel/ai/pull/16578"
+        },
+        {
+          "case_id": "CASE-108",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1893"
+        },
+        {
+          "case_id": "CASE-109",
+          "primary_url": "https://github.com/openai/codex/pull/30327"
+        },
+        {
+          "case_id": "CASE-113",
+          "primary_url": "https://github.com/can1357/oh-my-pi/pull/3038"
+        },
+        {
+          "case_id": "CASE-117",
+          "primary_url": "https://github.com/Gentleman-Programming/gentle-shell/pull/2234"
+        },
+        {
+          "case_id": "CASE-118",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/101074"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-007": "Partial repair / replay counterexample; not an implementation of exact persistence",
+        "CASE-002": "Implementation evidence",
+        "CASE-026": "Deterministic response serialization facet; not durable history storage"
+      }
+    },
+    {
+      "id": "RULE-004",
+      "name": "Use explicit session snapshots and append meaningful state updates",
+      "detection_mode": "Both",
+      "signals": "A new agent object rereads memory, skills, directory listings or environment state and rebuilds an early prompt each user turn.",
+      "preconditions": "A defined session or epoch has a stable instruction contract; required updates can be delivered as later state changes or explicit invalidations.",
+      "transformation": "Persist the rendered initial snapshot; refresh at deliberate boundaries; send meaningful new facts as append-only deltas instead of rewriting the original snapshot.",
+      "mechanism": "Prevents lifecycle reconstruction from silently changing the already processed prefix.",
+      "expected_effect": "Improves turn-to-turn and sibling reuse; deltas may add tokens, while excessive freezing may reduce task quality.",
+      "constraints": "Never freeze revocations or execution policy. Preserve source versions and freshness expectations; avoid treating missing snapshot data as proof of unchanged context.",
+      "minimal_validation": "Recreate the agent around stored history, change external memory, and verify which changes appear immediately, as deltas, or at reset. Check model behavior and cache metrics.",
+      "counterexamples": "Every request must reflect a changed higher-priority policy or the snapshot contains information unavailable to the child.",
+      "automation": "Detect automatically; snapshot lifetime and invalidation rules require review.",
+      "supporting_case_ids": [
+        "CASE-008",
+        "CASE-010",
+        "CASE-002",
+        "CASE-024",
+        "CASE-113",
+        "CASE-114",
+        "CASE-117"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-008",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/754"
+        },
+        {
+          "case_id": "CASE-010",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/4896"
+        },
+        {
+          "case_id": "CASE-002",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/4891"
+        },
+        {
+          "case_id": "CASE-024",
+          "primary_url": "https://github.com/Aider-AI/aider/commit/8b6b5584835edbddcedd7e43daa344a7fa549614"
+        },
+        {
+          "case_id": "CASE-113",
+          "primary_url": "https://github.com/can1357/oh-my-pi/pull/3038"
+        },
+        {
+          "case_id": "CASE-114",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/14255"
+        },
+        {
+          "case_id": "CASE-117",
+          "primary_url": "https://github.com/Gentleman-Programming/gentle-shell/pull/2234"
+        }
+      ]
+    },
+    {
+      "id": "RULE-005",
+      "name": "Separate declared tool schemas from enforced execution permissions",
+      "detection_mode": "Both plus execution-path audit",
+      "signals": "A child inherits parent history and model but narrows schemas before that history, while the executor already has an independent capability gate.",
+      "preconditions": "Child may access the parent context and schema information; every actual execution path enforces the narrower permission intersection.",
+      "transformation": "Inherit the parent's exact schema configuration and rendered prompt; append the child task; install and reliably clear a child-specific execution restriction.",
+      "mechanism": "Preserves the parent prefix without granting the child broader execution authority.",
+      "expected_effect": "Warm child calls can avoid large repeated prefill; larger catalogs and denied tool attempts may increase tokens or latency.",
+      "constraints": "Preserve target permissions, remote executor behavior, nested tools, cancellation, concurrency and audit identity. Prompt instructions are not the enforcement boundary.",
+      "minimal_validation": "Check byte parity under default and narrowed parent configurations; force forbidden calls on all dispatch paths; measure entire parent/child workflow.",
+      "counterexamples": "Child has a smaller information-access scope, executor bypasses local policy, different model, cold prefix, or a cheaper independent child already wins.",
+      "automation": "Architectural change requiring review; not a blind tool-list rewrite.",
+      "supporting_case_ids": [
+        "CASE-006"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-006",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/25434"
+        }
+      ]
+    },
+    {
+      "id": "RULE-006",
+      "name": "Share a compatible warm prefix with nonexecuting helpers",
+      "detection_mode": "Both",
+      "signals": "Summarizers, suggestions or reviewers copy large parent history but replace tools/system at the beginning.",
+      "preconditions": "Same compatible model/route/configuration; a likely live prefix; task can be expressed after the common context without losing necessary instruction authority.",
+      "transformation": "Add a gated helper path that retains common system/tools/history and appends its task. Keep an explicit nonexecuting result consumer and bounded fallback.",
+      "mechanism": "Reuses prefill across workflow stages instead of starting a different prefix for each helper.",
+      "expected_effect": "May reduce uncached input despite increasing total input. Cold calls, extra reasoning and fallback can cost more; smaller-model alternatives must be compared.",
+      "constraints": "Reject tool calls, validate structured results, preserve task facts, and propagate cancellation. Do not change cache-sensitive thinking settings while assuming message parity.",
+      "minimal_validation": "Test immediate warm, expired, resumed, different-model and invalid-result conditions. Measure full helper-plus-fallback cost and downstream quality.",
+      "counterexamples": "Distinct mandatory system policy, stripped media, cold parent, model mismatch, or latency dominated by output/reasoning.",
+      "automation": "Propose with review and provider-specific live verification.",
+      "supporting_case_ids": [
+        "CASE-009",
+        "CASE-013"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-009",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/6225"
+        },
+        {
+          "case_id": "CASE-013",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/8339"
+        }
+      ]
+    },
+    {
+      "id": "RULE-007",
+      "name": "Keep discovery out of the initial catalog without bypassing target policy",
+      "detection_mode": "Both plus scheduler audit",
+      "signals": "Tool search or skill activation mutates top-level schemas; a proposed generic wrapper directly calls target.execute.",
+      "preconditions": "Native deferred tools or a stable bridge are supported; runtime schema validation and target-aware permission lifecycle remain authoritative.",
+      "transformation": "Prefer native deferred loading when suitable. Otherwise return schemas as later context and unwrap a stable generic invocation before normal scheduling, preserving model-facing response identity.",
+      "mechanism": "Discovery appends context instead of altering the prefix that precedes all history.",
+      "expected_effect": "Smaller stable initial context and preserved reuse, offset by search calls, generic-argument errors and routing complexity.",
+      "constraints": "Preserve ask/deny/allow, hooks, redaction, subagent exclusions, cancellation, concurrency and IDs; prevent recursive or unavailable targets.",
+      "minimal_validation": "Compare eager/reveal/native/bridge variants; record tool-array hashes, discovery overhead, invalid arguments and forced policy outcomes across execution surfaces.",
+      "counterexamples": "Small always-used catalogs, weak bridge-following model, omitted target confirmations, or already cache-stable native tool references.",
+      "automation": "Detection automatic; implementation requires architectural review. Reject unsafe direct-dispatch shortcuts.",
+      "supporting_case_ids": [
+        "CASE-011",
+        "CASE-019",
+        "CASE-010"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-011",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/10410"
+        },
+        {
+          "case_id": "CASE-019",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/6268"
+        },
+        {
+          "case_id": "CASE-010",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/4896"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-019": "Rejected policy-preservation counterexample",
+        "CASE-010": "Message-based capability updates facet; not a deferred invocation bridge"
+      }
+    },
+    {
+      "id": "RULE-008",
+      "name": "Amortize destructive pruning with periodicity or hysteresis",
+      "detection_mode": "Both; long traces are necessary",
+      "signals": "Old observations are replaced every turn, or cleanup stops immediately below its own trigger threshold.",
+      "preconditions": "Context headroom permits stable intervals; protected recent facts and call/result pairs can be retained; hard overflow limits remain separate.",
+      "transformation": "Prune at fixed epochs or cross a high threshold then clear to a lower target. Leave the committed prefix untouched between events.",
+      "mechanism": "Trades fewer cache invalidations against a larger average context or deeper individual evictions.",
+      "expected_effect": "May reduce repeated writes/prefill. More retained tokens between events or rereads after eviction can offset gains.",
+      "constraints": "Preserve eligibility, pending results, media, durable facts and correct file-residency accounting. Do not delay a mandatory privacy deletion or overflow response.",
+      "minimal_validation": "Replay rolling, periodic and high/low variants on identical tool traces; measure mutation count, reusable prefix, U/W/R, rereads, task quality and completion latency.",
+      "counterexamples": "One output exceeds the gap, protected content saturates the budget, strict small window, or discarded data is frequently needed.",
+      "automation": "Candidate policy patch with bounded parameters; review retention semantics and validate tasks.",
+      "supporting_case_ids": [
+        "CASE-012",
+        "CASE-025"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-012",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/8464"
+        },
+        {
+          "case_id": "CASE-025",
+          "primary_url": "https://github.com/SWE-agent/SWE-agent/commit/b1840d80898d12cb75cf860b75b29da45d8637bb"
+        }
+      ]
+    },
+    {
+      "id": "RULE-009",
+      "name": "Stabilize rendered repository and retrieved-context snapshots",
+      "detection_mode": "Both",
+      "signals": "Repository maps or document bundles are recomputed or reordered for unchanged underlying content; irrelevant task text influences a large early map.",
+      "preconditions": "Source versions can be tracked and freshness invalidation is reliable; the useful context need not change on every question.",
+      "transformation": "Cache/version the rendered snapshot, use deterministic ordering, and refresh for relevant file or retrieval changes rather than incidental prompt changes. Place stable read-only material before volatile task context when permitted.",
+      "mechanism": "Keeps useful model context identical across requests; the local content cache matters only because its emitted prefix stabilizes.",
+      "expected_effect": "Potential model-prefill savings plus local generation savings; stale maps can reduce success and extra retained context can raise cost.",
+      "constraints": "Edits, branch changes, access changes and source deletions must invalidate appropriately. Do not sort ranked retrieval results blindly if ranking affects quality.",
+      "minimal_validation": "Repeat tasks against unchanged files, then modify a relevant file and switch revisions. Assert prompt stability and timely refresh; evaluate navigation and correctness.",
+      "counterexamples": "Highly task-specific retrieval, rapidly changing working trees, missing invalidation, or arbitrary nonprefix chunks under a strict-prefix engine.",
+      "automation": "Deterministic rendering is often automatic; refresh policy requires review.",
+      "supporting_case_ids": [
+        "CASE-024",
+        "CASE-108"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-024",
+          "primary_url": "https://github.com/Aider-AI/aider/commit/8b6b5584835edbddcedd7e43daa344a7fa549614"
+        },
+        {
+          "case_id": "CASE-108",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1893"
+        }
+      ]
+    },
+    {
+      "id": "RULE-010",
+      "name": "Write discoverable cache boundaries at stable, eligible positions",
+      "detection_mode": "Both; inspect the final wire representation",
+      "signals": "Only a volatile final block is marked, plugin expansion exceeds marker coverage, markers land on ineligible blocks, or earlier writes fall outside lookup coverage.",
+      "preconditions": "A versioned provider contract specifies eligible blocks, minimum length, marker budget, TTL ordering and lookup behavior.",
+      "transformation": "Allocate boundaries after stable tools/system/shared context and near the growing tail as needed; preserve an earlier useful boundary rather than blindly marking every block.",
+      "mechanism": "Makes unchanged prefixes actual written and discoverable entries instead of merely equal text.",
+      "expected_effect": "Potentially more reads and fewer unnecessary writes; extra cache writes may carry a premium. No change to semantic context size is required.",
+      "constraints": "Do not flatten roles, media, signed thinking or tool blocks merely to fit a marker heuristic. Respect current provider rules rather than historical magic constants.",
+      "minimal_validation": "Capture raw serialized blocks and boundary positions for long history, parallel tools and plugins; observe write/read counters on the next request.",
+      "counterexamples": "Implicit-only provider, prefix below minimum, invalid block kind, exhausted marker budget, or no repeated prefix.",
+      "automation": "Automatic patch within a tested provider adapter; cross-role restructuring requires review.",
+      "supporting_case_ids": [
+        "CASE-003",
+        "CASE-015",
+        "CASE-020",
+        "CASE-022",
+        "CASE-027",
+        "CASE-029",
+        "CASE-030",
+        "CASE-033",
+        "CASE-034",
+        "CASE-005",
+        "CASE-102",
+        "CASE-104",
+        "CASE-112",
+        "CASE-115",
+        "CASE-116",
+        "CASE-122",
+        "CASE-123"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-003",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/2722"
+        },
+        {
+          "case_id": "CASE-015",
+          "primary_url": "https://github.com/anomalyco/opencode/pull/5550"
+        },
+        {
+          "case_id": "CASE-020",
+          "primary_url": "https://github.com/cline/cline/pull/12928"
+        },
+        {
+          "case_id": "CASE-022",
+          "primary_url": "https://github.com/RooCodeInc/Roo-Code/pull/11426"
+        },
+        {
+          "case_id": "CASE-027",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/10007"
+        },
+        {
+          "case_id": "CASE-029",
+          "primary_url": "https://github.com/langchain-ai/langchain/pull/35969"
+        },
+        {
+          "case_id": "CASE-030",
+          "primary_url": "https://github.com/langchain-ai/langchain/pull/37057"
+        },
+        {
+          "case_id": "CASE-033",
+          "primary_url": "https://github.com/vercel/ai/pull/9330"
+        },
+        {
+          "case_id": "CASE-034",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/7560"
+        },
+        {
+          "case_id": "CASE-005",
+          "primary_url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching"
+        },
+        {
+          "case_id": "CASE-102",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1815"
+        },
+        {
+          "case_id": "CASE-104",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2312"
+        },
+        {
+          "case_id": "CASE-112",
+          "primary_url": "https://github.com/vercel/ai/pull/17577"
+        },
+        {
+          "case_id": "CASE-115",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/13521"
+        },
+        {
+          "case_id": "CASE-116",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/11640"
+        },
+        {
+          "case_id": "CASE-122",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/4865"
+        },
+        {
+          "case_id": "CASE-123",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/4604"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-022": "Historical implementation reverted with broader SDK migration",
+        "CASE-005": "Bundled production engineering report; per-component effect not isolated"
+      }
+    },
+    {
+      "id": "RULE-011",
+      "name": "Preserve supported cache controls through every adapter layer",
+      "detection_mode": "Static option dataflow plus wire capture",
+      "signals": "Public settings expose cache TTL/key/control but allowlists, aliases, converters or streaming paths drop or rename it before the provider call.",
+      "preconditions": "The endpoint and model version support the field, and the application's requested option is valid for that path.",
+      "transformation": "Add typed propagation and serialization in all applicable paths; gate on dated capability facts; retain explicit user settings and compatible defaults.",
+      "mechanism": "Repairs cache enrollment or policy that request structure alone cannot activate.",
+      "expected_effect": "Can enable caching or retention with no prompt-content change; unsupported fields can instead cause failures or unexpected billing.",
+      "constraints": "Streaming and nonstreaming paths, native and compatible APIs, sync/async paths and model aliases must agree. Do not force a field on unsupported models. Preserve explicit caller choices even if their values match generated defaults; track option provenance.",
+      "minimal_validation": "Assert final outgoing JSON for both modes, explicit overrides and unsupported models; then confirm actual provider cache accounting.",
+      "counterexamples": "The field is intentionally unsupported or obsolete, the provider already applies the desired default, or the miss is caused by content drift.",
+      "automation": "Good automatic patch target when the capability contract and schemas are known.",
+      "supporting_case_ids": [
+        "CASE-020",
+        "CASE-027",
+        "CASE-028",
+        "CASE-031",
+        "CASE-032",
+        "CASE-034",
+        "CASE-035",
+        "CASE-022",
+        "CASE-029",
+        "CASE-102",
+        "CASE-103",
+        "CASE-104",
+        "CASE-105",
+        "CASE-106",
+        "CASE-107",
+        "CASE-110",
+        "CASE-111",
+        "CASE-112",
+        "CASE-119",
+        "CASE-122",
+        "CASE-123",
+        "CASE-124"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-020",
+          "primary_url": "https://github.com/cline/cline/pull/12928"
+        },
+        {
+          "case_id": "CASE-027",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/10007"
+        },
+        {
+          "case_id": "CASE-028",
+          "primary_url": "https://github.com/langchain-ai/langchain/pull/37867"
+        },
+        {
+          "case_id": "CASE-031",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/10513"
+        },
+        {
+          "case_id": "CASE-032",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/10103"
+        },
+        {
+          "case_id": "CASE-034",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/7560"
+        },
+        {
+          "case_id": "CASE-035",
+          "primary_url": "https://github.com/vercel/ai/pull/23635"
+        },
+        {
+          "case_id": "CASE-022",
+          "primary_url": "https://github.com/RooCodeInc/Roo-Code/pull/11426"
+        },
+        {
+          "case_id": "CASE-029",
+          "primary_url": "https://github.com/langchain-ai/langchain/pull/35969"
+        },
+        {
+          "case_id": "CASE-102",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1815"
+        },
+        {
+          "case_id": "CASE-103",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/1830"
+        },
+        {
+          "case_id": "CASE-104",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2312"
+        },
+        {
+          "case_id": "CASE-105",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2375"
+        },
+        {
+          "case_id": "CASE-106",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2379"
+        },
+        {
+          "case_id": "CASE-107",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2628"
+        },
+        {
+          "case_id": "CASE-110",
+          "primary_url": "https://github.com/openai/codex/pull/55587"
+        },
+        {
+          "case_id": "CASE-111",
+          "primary_url": "https://github.com/farion1231/cc-switch/pull/2218"
+        },
+        {
+          "case_id": "CASE-112",
+          "primary_url": "https://github.com/vercel/ai/pull/17577"
+        },
+        {
+          "case_id": "CASE-119",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/79161"
+        },
+        {
+          "case_id": "CASE-122",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/4865"
+        },
+        {
+          "case_id": "CASE-123",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/4604"
+        },
+        {
+          "case_id": "CASE-124",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/3678"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-022": "Historical provider-option placement repair, reverted with broader SDK migration"
+      }
+    },
+    {
+      "id": "RULE-012",
+      "name": "Match retention and cold-path behavior to measured reuse",
+      "detection_mode": "Both plus request-timing data",
+      "signals": "Reuse intervals exceed TTL, fixed defaults ignore long sessions, or explicit cache references survive deletion/expiry or leak across incompatible model configuration.",
+      "preconditions": "Supported retention settings, expected reuse timing, correct resource identity and an understood creation/read/storage price model.",
+      "transformation": "Choose supported retention for measured reuse, honor explicit overrides, and avoid repeatedly writing abandoned prefixes. Gate expensive inherited-prefix paths on credible recency; test expiry and safe fallback.",
+      "mechanism": "Raises availability of eligible prefixes while accounting for retention premiums and cold-path costs.",
+      "expected_effect": "Longer retention can reduce rebuilds but increase write/storage charges; warm compaction can lose when the entry is cold.",
+      "constraints": "Respect retention policy and user isolation, preserve inline content for fallback, bound retries, and do not reuse a cache with incompatible model/tools/system.",
+      "minimal_validation": "Test within-TTL, expired, deleted, model-changed and low-reuse cases; include creation, writes, reads, storage and fallback in total cost.",
+      "counterexamples": "One-shot prompts, rare reuse, explicit storage cost exceeds savings, or retention restrictions forbid the option.",
+      "automation": "Configuration changes need workload evidence; lifecycle repairs may be automated within a known adapter.",
+      "supporting_case_ids": [
+        "CASE-013",
+        "CASE-005",
+        "CASE-034",
+        "CASE-035",
+        "CASE-104",
+        "CASE-105",
+        "CASE-106",
+        "CASE-107"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-013",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/8339"
+        },
+        {
+          "case_id": "CASE-005",
+          "primary_url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching"
+        },
+        {
+          "case_id": "CASE-034",
+          "primary_url": "https://github.com/pydantic/pydantic-ai/pull/7560"
+        },
+        {
+          "case_id": "CASE-035",
+          "primary_url": "https://github.com/vercel/ai/pull/23635"
+        },
+        {
+          "case_id": "CASE-104",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2312"
+        },
+        {
+          "case_id": "CASE-105",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2375"
+        },
+        {
+          "case_id": "CASE-106",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2379"
+        },
+        {
+          "case_id": "CASE-107",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2628"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-013": "Cold-prefix economic constraint; not a TTL lifecycle implementation",
+        "CASE-005": "Bundled retention change; component effect not isolated",
+        "CASE-034": "Provider-specific retention planning and recorded request evidence",
+        "CASE-035": "Longer TTL/prewarm propagation; no live API verification"
+      }
+    },
+    {
+      "id": "RULE-013",
+      "name": "Stabilize cache identity and locality within the correct scope",
+      "detection_mode": "Both plus routing observations",
+      "signals": "Cache-routing keys hash the full growing transcript or are regenerated per request; a proxy switches provider/worker despite compatible prefixes.",
+      "preconditions": "The endpoint version actually uses the key/route for locality, and the intended grouping respects user/session/trust boundaries.",
+      "transformation": "Use a stable documented session or content-group identity where appropriate; preserve provider affinity when economically useful; separate request IDs from cache identities.",
+      "mechanism": "Makes compatible requests more likely to reach the same live cache domain. It does not repair content mismatch.",
+      "expected_effect": "Potentially more hits; excessive concentration can increase queues or reduce load balancing. Context size is unchanged.",
+      "constraints": "Never remove cache salts or broaden confidential sharing just to raise hits. Current OpenAI key semantics differ from older routing fixes.",
+      "minimal_validation": "Compare same content with stable versus changing keys/routes under fixed load, then a concurrency sweep; inspect hit counts and tail latency.",
+      "counterexamples": "New provider generation ignores key for routing, cache is shared across workers, keys already stable, or locality hurts load balance.",
+      "automation": "Automatic only with an explicit provider contract and known identity scope; otherwise review.",
+      "supporting_case_ids": [
+        "CASE-004",
+        "CASE-018",
+        "CASE-005",
+        "CASE-021",
+        "CASE-110",
+        "CASE-111",
+        "CASE-119",
+        "CASE-120",
+        "CASE-121"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-004",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/3793"
+        },
+        {
+          "case_id": "CASE-018",
+          "primary_url": "https://github.com/anomalyco/opencode/pull/22957"
+        },
+        {
+          "case_id": "CASE-005",
+          "primary_url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching"
+        },
+        {
+          "case_id": "CASE-021",
+          "primary_url": "https://github.com/openai/codex/pull/33035"
+        },
+        {
+          "case_id": "CASE-110",
+          "primary_url": "https://github.com/openai/codex/pull/55587"
+        },
+        {
+          "case_id": "CASE-111",
+          "primary_url": "https://github.com/farion1231/cc-switch/pull/2218"
+        },
+        {
+          "case_id": "CASE-119",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/79161"
+        },
+        {
+          "case_id": "CASE-120",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/86733"
+        },
+        {
+          "case_id": "CASE-121",
+          "primary_url": "https://github.com/NousResearch/hermes-agent/pull/139876"
+        }
+      ]
+    },
+    {
+      "id": "RULE-014",
+      "name": "Admit warming and fan-out coordination only when they repay their overhead",
+      "detection_mode": "Runtime timing and usage traces",
+      "signals": "Concurrent children race on a cold prefix or human pauses repeatedly expire it; a timer starts repeated low-output model calls.",
+      "preconditions": "Expected future reuse and cache-write visibility are measured; a warm-up request can be constructed without tool execution or history mutation.",
+      "transformation": "Prefer one naturally required first request when scheduling permits; otherwise bound optional warming by expected reuse, cancellation, and a strict lifetime. Keep it off when baseline reuse is already high.",
+      "mechanism": "Can make an entry available before dependent calls, but adds requests and potentially serial delay.",
+      "expected_effect": "Potentially fewer repeated cache writes; extra tokens, requests, rate-limit pressure and critical-path delay can overwhelm savings.",
+      "constraints": "A warmer must not consume user input, leave agent state active, execute tools, or survive session cancellation.",
+      "minimal_validation": "Measure original parallel fan-out versus one-first and explicit-warm variants; vary pause and fan-out size; include p95 task latency and unused-warm cost.",
+      "counterexamples": "Already high reuse, small prefix, low reuse probability, tight latency requirements, rate limits or long generation that consumes TTL.",
+      "automation": "Default abstain; enable only from measured workload economics.",
+      "supporting_case_ids": [
+        "CASE-023",
+        "CASE-035"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-023",
+          "primary_url": "https://github.com/Aider-AI/aider/commit/f2e1e177414bad2a50fb99b73b06d575f722a690"
+        },
+        {
+          "case_id": "CASE-035",
+          "primary_url": "https://github.com/vercel/ai/pull/23635"
+        }
+      ],
+      "evidence_roles": {
+        "CASE-023": "Implemented warming-regression repair; not a quantitative warming benefit",
+        "CASE-035": "Native prewarm option propagation; profitability not measured"
+      }
+    },
+    {
+      "id": "RULE-015",
+      "name": "Make cache evidence auditable before selecting a transformation",
+      "detection_mode": "Instrumentation and source audit",
+      "signals": "A dashboard reports only hit percentage, usage fields are dropped, cache categories are double counted, or benchmark claims mix simulation with live-provider results.",
+      "preconditions": "Provider-specific usage semantics and the complete task boundary are known.",
+      "transformation": "Normalize ordinary/write/read input, retain raw usage, record model/route/config/timestamps, and attribute helper, retry, search and fallback calls to the task.",
+      "mechanism": "This is an enabling diagnostic rule, not a direct cache optimization. It prevents selecting a structurally plausible but economically worse patch.",
+      "expected_effect": "No intrinsic prefill reduction; better optimization decisions and reproducible evaluation, with small logging overhead.",
+      "constraints": "Store hashes or redacted structural metadata where raw prompts contain private data. Missing counters mean unknown, not zero; streaming terminal usage must be captured.",
+      "minimal_validation": "Reconcile a small request sequence against provider response fields and billing assumptions; verify partial streams, retries and mixed cached/uncached input.",
+      "counterexamples": "Synthetic prefix similarity alone cannot establish actual residency, cost or latency; model task success cannot be inferred from a usage counter.",
+      "automation": "Usually automatic instrumentation; interpretation of outcomes still requires workload context.",
+      "supporting_case_ids": [
+        "CASE-003",
+        "CASE-012",
+        "CASE-013",
+        "CASE-005",
+        "CASE-104",
+        "CASE-105",
+        "CASE-107"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-003",
+          "primary_url": "https://github.com/HKUDS/nanobot/pull/2722"
+        },
+        {
+          "case_id": "CASE-012",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/8464"
+        },
+        {
+          "case_id": "CASE-013",
+          "primary_url": "https://github.com/QwenLM/qwen-code/pull/8339"
+        },
+        {
+          "case_id": "CASE-005",
+          "primary_url": "https://projectdiscovery.io/blog/how-we-cut-llm-cost-with-prompt-caching"
+        },
+        {
+          "case_id": "CASE-104",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2312"
+        },
+        {
+          "case_id": "CASE-105",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2375"
+        },
+        {
+          "case_id": "CASE-107",
+          "primary_url": "https://github.com/0xPlaygrounds/rig/pull/2628"
+        }
+      ]
+    },
+    {
+      "id": "RULE-016",
+      "name": "Serialize independent parallel tool results in a stable semantic order",
+      "detection_mode": "Both",
+      "signals": "Parallel completions are pushed into a shared array and later serialized in completion order; equivalent tool-call histories produce reordered result blocks.",
+      "preconditions": "Result order is semantically independent, assistant call order and call IDs are stable, and all other earlier prefix material is compatible.",
+      "transformation": "Retain parallel execution but order completed result blocks by the originating assistant tool-call sequence. Preserve non-result positions, duplicates and unknown-ID handling deterministically.",
+      "mechanism": "Removes timing-dependent differences when equivalent history is reconstructed, replayed or shared. Appending a batch once and replaying it unchanged was already stable within that session.",
+      "expected_effect": "Potentially improves reuse across equivalent reconstructions without reducing context size or serializing tool execution. No gain if earlier call IDs/content differ or replay order was already fixed.",
+      "constraints": "Preserve exact call/result association, error outputs, non-result content and any semantically meaningful ordering. Do not reorder side-effect execution.",
+      "minimal_validation": "Force reversed completion timings for the same call sequence and compare final messages, including unknown IDs and mixed content; then replay with compatible IDs and measure provider usage.",
+      "counterexamples": "Dependent operations, streaming semantics that intentionally expose completion order, randomized earlier call IDs, or immutable already-persisted batches.",
+      "automation": "Good focused patch candidate at a known message-conversion boundary with pairing and semantics tests.",
+      "supporting_case_ids": [
+        "CASE-026"
+      ],
+      "supporting_sources": [
+        {
+          "case_id": "CASE-026",
+          "primary_url": "https://github.com/vercel/ai/pull/16578"
+        }
+      ]
+    }
+  ]
+}

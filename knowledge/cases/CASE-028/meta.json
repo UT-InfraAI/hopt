@@ -1,0 +1,31 @@
+{
+  "case_id": "CASE-028",
+  "url": "https://github.com/langchain-ai/langchain/pull/37867",
+  "repo": "langchain-ai/langchain",
+  "kind": "pull",
+  "fix_commit": "4cdd47b253d78a4987f1e0aec51b78948c2e8b09",
+  "pre_fix_commit": "08c95c9f5b022dfba2f92458ae3f39d277724355",
+  "merged": true,
+  "files": [
+    {
+      "path": "libs/langchain_v1/langchain/agents/middleware/model_fallback.py",
+      "additions": 277,
+      "deletions": 7,
+      "is_test": false
+    },
+    {
+      "path": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_model_fallback.py",
+      "additions": 644,
+      "deletions": 1,
+      "is_test": true
+    },
+    {
+      "path": "libs/langchain_v1/uv.lock",
+      "additions": 6,
+      "deletions": 8,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 1059
+}

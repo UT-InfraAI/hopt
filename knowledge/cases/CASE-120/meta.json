@@ -1,0 +1,63 @@
+{
+  "case_id": "CASE-120",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/86733",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "e3fab0437ee50ebe511cec57b9ac36f0c2803268",
+  "pre_fix_commit": "96cdf19a0b3f2bae5f5e204012ee698a335bc415",
+  "merged": true,
+  "files": [
+    {
+      "path": "agent/auxiliary_client.py",
+      "additions": 19,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "agent/chat_completion_helpers.py",
+      "additions": 27,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "agent/prompt_cache_scope.py",
+      "additions": 125,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "agent/transports/chat_completions.py",
+      "additions": 11,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "agent/transports/codex.py",
+      "additions": 22,
+      "deletions": 8,
+      "is_test": false
+    },
+    {
+      "path": "agent/turn_context.py",
+      "additions": 12,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "tests/agent/test_prompt_cache_scope.py",
+      "additions": 386,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 770,
+  "title": "Preserve cache identity across compression session rotation",
+  "mechanism": "Derives cache scope from the compression-lineage root instead of the rotating physical session ID. Applies that scope to main and auxiliary requests while retaining isolation for branches and delegated children.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-013"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

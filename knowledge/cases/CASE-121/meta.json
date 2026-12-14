@@ -1,0 +1,39 @@
+{
+  "case_id": "CASE-121",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/139876",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "3ad7f67f5a84de387fa14521a451d27584bfc992",
+  "pre_fix_commit": "c80ab024a5c4dc65b136666e5cf4e1d7fbd88f48",
+  "merged": true,
+  "files": [
+    {
+      "path": "agent/transports/codex.py",
+      "additions": 13,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "gateway/session_cron.py",
+      "additions": 7,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/agent/transports/test_codex_transport_cron_scope.py",
+      "additions": 138,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 195,
+  "title": "Reuse one cache scope across recurring cron fires",
+  "mechanism": "The unified scheduler generated local session IDs that escaped legacy cron normalization. Resolving the bound cron admission now gives repeated fires a stable per-job scope across four routing consumers.",
+  "language": "Python",
+  "rule_ids": [
+    "RULE-013"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

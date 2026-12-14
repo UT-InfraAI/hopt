@@ -1,0 +1,8 @@
+[
+ "[T1] Read file1.txt, file2.txt one at a time and summarize them.",
+ "[T2] Read file3.txt, file4.txt one at a time and summarize them.",
+ "[T3] Read file5.txt, file6.txt one at a time and summarize them.",
+ "[T4] Read file7.txt, file8.txt one at a time and summarize them.",
+ "[T5] Read file9.txt, file10.txt one at a time and summarize them.",
+ "[T6] Read file1.txt, file2.txt one at a time and summarize them."
+]

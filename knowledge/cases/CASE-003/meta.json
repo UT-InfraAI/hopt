@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-003",
+  "url": "https://github.com/HKUDS/nanobot/pull/2722",
+  "repo": "HKUDS/nanobot",
+  "kind": "pull",
+  "fix_commit": "cf56d15bdfb981e52708ee595a11b7bc2a094f7e",
+  "pre_fix_commit": "17d9d74cccff6278f1d51c57cb4a3cd2488b0429",
+  "merged": true,
+  "files": [
+    {
+      "path": "nanobot/agent/tools/registry.py",
+      "additions": 29,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/providers/anthropic_provider.py",
+      "additions": 4,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/providers/base.py",
+      "additions": 35,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "nanobot/providers/openai_compat_provider.py",
+      "additions": 4,
+      "deletions": 2,
+      "is_test": false
+    },
+    {
+      "path": "tests/providers/test_prompt_cache_markers.py",
+      "additions": 87,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/tools/test_tool_registry.py",
+      "additions": 49,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 319
+}

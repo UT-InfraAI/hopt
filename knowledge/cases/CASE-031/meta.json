@@ -1,0 +1,49 @@
+{
+  "case_id": "CASE-031",
+  "url": "https://github.com/pydantic/pydantic-ai/pull/10513",
+  "repo": "pydantic/pydantic-ai",
+  "kind": "pull",
+  "fix_commit": "c9675de73c143315d39a53342f6e4886b74f377f",
+  "pre_fix_commit": "39f2af211fff0c8cf0d3a1c3b4ad6988efa4cc83",
+  "merged": true,
+  "files": [
+    {
+      "path": "docs/capabilities/caching.md",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "docs/models/anthropic.md",
+      "additions": 3,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+      "additions": 12,
+      "deletions": 12,
+      "is_test": false
+    },
+    {
+      "path": "pydantic_ai_slim/pydantic_ai/providers/anthropic.py",
+      "additions": 1,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "tests/models/anthropic/test_automatic_caching_clients.py",
+      "additions": 110,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "tests/models/test_anthropic.py",
+      "additions": 2,
+      "deletions": 51,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 320
+}

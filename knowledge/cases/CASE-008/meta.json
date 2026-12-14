@@ -1,0 +1,25 @@
+{
+  "case_id": "CASE-008",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/754",
+  "repo": "NousResearch/hermes-agent",
+  "kind": "pull",
+  "fix_commit": "a2d0d071098e935ec9a22fbb12966ff226630bf2",
+  "pre_fix_commit": "aaf8f2d2d2db7e7e768cd7ee6563c5bfc86d0355",
+  "merged": true,
+  "files": [
+    {
+      "path": "run_agent.py",
+      "additions": 45,
+      "deletions": 10,
+      "is_test": false
+    },
+    {
+      "path": "tests/test_run_agent.py",
+      "additions": 133,
+      "deletions": 0,
+      "is_test": true
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 227
+}

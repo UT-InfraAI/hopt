@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-018",
+  "url": "https://github.com/anomalyco/opencode/pull/22957",
+  "repo": "anomalyco/opencode",
+  "kind": "pull",
+  "fix_commit": "cb18f2ef407c49e7e91e03f0b7c4a72c2d4d05c1",
+  "pre_fix_commit": "dbe2ff52b25abf8cdeb878aa32614be22f28131f",
+  "merged": true,
+  "files": [
+    {
+      "path": "packages/opencode/src/provider/transform.ts",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": false,
+  "diff_lines": 12
+}

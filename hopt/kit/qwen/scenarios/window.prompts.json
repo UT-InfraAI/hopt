@@ -1,0 +1,12 @@
+[
+ "[T1] Read file1.txt, file2.txt, file3.txt one at a time and summarize them.",
+ "[T2] Read file4.txt, file5.txt, file6.txt one at a time and summarize them.",
+ "[T3] Read file7.txt, file8.txt, file9.txt one at a time and summarize them.",
+ "[T4] Read file10.txt, file1.txt, file2.txt one at a time and summarize them.",
+ "[T5] Read file3.txt, file4.txt, file5.txt one at a time and summarize them.",
+ "[T6] Read file6.txt, file7.txt, file8.txt one at a time and summarize them.",
+ "[T7] Read file9.txt, file10.txt, file1.txt one at a time and summarize them.",
+ "[T8] Read file2.txt, file3.txt, file4.txt one at a time and summarize them.",
+ "[T9] Read file5.txt, file6.txt, file7.txt one at a time and summarize them.",
+ "[T10] Read file8.txt, file9.txt, file10.txt one at a time and summarize them."
+]

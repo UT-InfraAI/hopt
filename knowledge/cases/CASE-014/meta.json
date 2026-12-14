@@ -1,0 +1,31 @@
+{
+  "case_id": "CASE-014",
+  "url": "https://github.com/openclaw/openclaw/pull/20597",
+  "repo": "openclaw/openclaw",
+  "kind": "pull",
+  "fix_commit": "4b7d89100eef2f7ccdf5b534c2d289660e0f8241",
+  "pre_fix_commit": "ff3a7e563545df532759e5cf4d747a4ba61b1748",
+  "merged": true,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "additions": 1,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/auto-reply/reply/inbound-meta.test.ts",
+      "additions": 68,
+      "deletions": 54,
+      "is_test": true
+    },
+    {
+      "path": "src/auto-reply/reply/inbound-meta.ts",
+      "additions": 10,
+      "deletions": 10,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 222
+}

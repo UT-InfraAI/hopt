@@ -1,0 +1,40 @@
+{
+  "case_id": "CASE-112",
+  "url": "https://github.com/vercel/ai/pull/17577",
+  "repo": "vercel/ai",
+  "kind": "pull",
+  "fix_commit": "33647d7d294e6afdbb7c63afdde2f3543d02c4e6",
+  "pre_fix_commit": "9218ebe24b78afe44d980d1e7f32ff30f8d6e657",
+  "merged": true,
+  "files": [
+    {
+      "path": ".changeset/tender-tools-remember.md",
+      "additions": 5,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "packages/ai/src/prompt/convert-to-language-model-prompt.test.ts",
+      "additions": 131,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "packages/ai/src/prompt/convert-to-language-model-prompt.ts",
+      "additions": 13,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 185,
+  "title": "Preserve cache options when combining tool messages",
+  "mechanism": "Consecutive tool-message conversion previously dropped later providerOptions and misplaced Anthropic breakpoints. The converter transfers prior message options onto its final content part before combining messages.",
+  "language": "TypeScript",
+  "rule_ids": [
+    "RULE-010",
+    "RULE-011"
+  ],
+  "proposed_rule": null,
+  "source": "research"
+}

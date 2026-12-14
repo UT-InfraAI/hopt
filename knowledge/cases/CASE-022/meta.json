@@ -1,0 +1,187 @@
+{
+  "case_id": "CASE-022",
+  "url": "https://github.com/RooCodeInc/Roo-Code/pull/11426",
+  "repo": "RooCodeInc/Roo-Code",
+  "kind": "pull",
+  "fix_commit": "897c372d2d218fc870bb13f9279d651fb1348d50",
+  "pre_fix_commit": "fa9dff4a069a8b58bd4a6b3dce4f1fbf482189c8",
+  "merged": true,
+  "files": [
+    {
+      "path": "src/api/index.ts",
+      "additions": 7,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/__tests__/anthropic.spec.ts",
+      "additions": 26,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "src/api/providers/__tests__/minimax.spec.ts",
+      "additions": 1,
+      "deletions": 5,
+      "is_test": true
+    },
+    {
+      "path": "src/api/providers/anthropic-vertex.ts",
+      "additions": 18,
+      "deletions": 59,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/anthropic.ts",
+      "additions": 20,
+      "deletions": 48,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/azure.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/baseten.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/bedrock.ts",
+      "additions": 27,
+      "deletions": 82,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/deepseek.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/fireworks.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/gemini.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/lm-studio.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/minimax.ts",
+      "additions": 3,
+      "deletions": 36,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/mistral.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/native-ollama.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/openai-compatible.ts",
+      "additions": 16,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/openai-native.ts",
+      "additions": 2,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/openai.ts",
+      "additions": 7,
+      "deletions": 3,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/openrouter.ts",
+      "additions": 11,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/requesty.ts",
+      "additions": 11,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/roo.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/sambanova.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/vercel-ai-gateway.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/vertex.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/xai.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/providers/zai.ts",
+      "additions": 3,
+      "deletions": 1,
+      "is_test": false
+    },
+    {
+      "path": "src/api/transform/__tests__/cache-breakpoints.spec.ts",
+      "additions": 274,
+      "deletions": 0,
+      "is_test": true
+    },
+    {
+      "path": "src/api/transform/cache-breakpoints.ts",
+      "additions": 126,
+      "deletions": 0,
+      "is_test": false
+    },
+    {
+      "path": "src/core/task/Task.ts",
+      "additions": 10,
+      "deletions": 0,
+      "is_test": false
+    }
+  ],
+  "has_test": true,
+  "diff_lines": 1581
+}
